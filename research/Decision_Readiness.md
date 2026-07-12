@@ -14,7 +14,8 @@
 | International alternatives | Singapore, AU/NZ, Brazil and US baseline | Initial landscape | Deeper payment/ERP linkage and adoption evidence. |
 | Costs quantified | Measurement protocol and external benchmarks | Not ECTF-specific | Direct observations and controlled comparisons. |
 | Privacy/security model | Preliminary threat model, prohibited defaults and pilot gates | Partial | Flow-specific controller/legal-basis analysis, retention law and DPIA with real pilot design. |
-| Naming collision checked | Exact phrase web discovery only | Weak | EUIPO/WIPO/company/project/domain checks. |
+| Naming collision checked | Preliminary exact-name and acronym review documented | Weak | Interactive EUIPO/TMview and WIPO searches, relevant classes, company/project/domain checks and professional review. |
+| Pilot protocol operationalised | Participation brief, protocol, data plan, DPIA screen, scoring rubric and validated blank instruments | Instrument-ready | Approved participants, frozen registration, real-system execution and independent reproduction. |
 
 ## Current hypothesis weighting
 

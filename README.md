@@ -44,6 +44,7 @@ ECTF would not replace ViDA, EN 16931, Peppol, ISO 20022, eIDAS/EUDI, payment sc
 - `examples/` — citizen, SME, accounting, audit and banking scenarios.
 - `decisions/` — architecture and governance decision records.
 - `roadmap/` — phase gates, pilot and rollout planning.
+- `pilot/` — participant brief, study protocol, privacy/data controls, decision rubric and blank data instruments.
 - `website/` — future public project site.
 
 ## Evidence policy
@@ -56,6 +57,7 @@ Synthetic fixtures exercise simple settlement, aggregate payment, partial paymen
 
 ```bash
 python3 scripts/validate_fixtures.py
+python3 scripts/validate_pilot_templates.py
 ```
 
 The fixture envelope and terminology are non-normative research tools. Passing them does not imply ECTF conformance or market-wide interoperability.

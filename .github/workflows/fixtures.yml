@@ -17,3 +17,5 @@ jobs:
           python-version: "3.12"
       - name: Validate synthetic fixtures
         run: python3 scripts/validate_fixtures.py
+      - name: Validate pilot instruments
+        run: python3 scripts/validate_pilot_templates.py

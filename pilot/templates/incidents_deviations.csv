@@ -1,0 +1,1 @@
+record_id,record_type,study_case_id,detected_at_utc,reported_by,severity,description_code,protocol_version,affected_step,immediate_action,stop_triggered,resolution,approved_by,closed_at_utc

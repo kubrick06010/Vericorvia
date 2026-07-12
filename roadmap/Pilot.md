@@ -4,6 +4,8 @@
 
 **Target duration:** 9-12 months after the research MVP gate
 
+**Execution package:** see the versioned [pilot kit](../pilot/README.md) for onboarding, protocol, data management, DPIA screening, result scoring and blank registers.
+
 ## Objective
 
 Determine, with reproducible evidence, whether commercial-to-financial relationships survive real invoice, payment, bank and ERP transformations; measure the resulting costs; and decide among H0-H3 without exposing unnecessary transaction data.
