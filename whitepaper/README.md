@@ -1,5 +1,5 @@
 # Technical white paper
 
-The technical white paper will be developed from validated research conclusions. Its planned scope includes the current European architecture, use cases, data and event models, APIs, mappings to existing standards, security, privacy, governance, ERP and bank compatibility, and an implementation roadmap.
+The first research draft is available in [WhitePaper.md](WhitePaper.md). Its scope includes the current European architecture, use cases, requirements for a possible relationship model, API decision criteria, mappings to existing standards, security, privacy, governance, ERP and bank compatibility, international comparison, cost evidence and an implementation roadmap.
 
-No architectural claim in the white paper should precede the corresponding evidence record.
+No architectural claim in the white paper should precede the corresponding evidence record. Chapters describing data or APIs remain requirements and decision criteria—not a normative ECTF design—until the research gate is passed.

@@ -24,3 +24,5 @@ All notable changes to ECTF will be recorded here.
 - Added a preliminary privacy/security threat model that prohibits central transaction storage and public resolvability by default.
 - Added non-normative research terminology and five synthetic relationship fixtures.
 - Added a standard-library validator for cardinality, allocation, balance and expected-loss checks.
+- Added White Paper v0.1.0-research, integrating the evidence base into a gated technical narrative.
+- Added a selected primary-source BibTeX bibliography.
