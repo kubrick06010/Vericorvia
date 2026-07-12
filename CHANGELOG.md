@@ -22,3 +22,5 @@ All notable changes to ECTF will be recorded here.
 - Added an explicit H0–H3 readiness gate; H2 currently leads but framework design remains unapproved.
 - Recorded FIDA's provisional legislative status and guarded against treating the 2023 proposal as final law.
 - Added a preliminary privacy/security threat model that prohibits central transaction storage and public resolvability by default.
+- Added non-normative research terminology and five synthetic relationship fixtures.
+- Added a standard-library validator for cardinality, allocation, balance and expected-loss checks.

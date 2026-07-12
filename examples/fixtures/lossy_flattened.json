@@ -1,0 +1,15 @@
+{
+  "fixture_version": "research-fixture-0.1",
+  "scenario_id": "LOSSY-FLATTENED",
+  "description": "Negative case: three invoice IDs survive only as flattened text without allocations.",
+  "currency": "EUR",
+  "expected_valid": false,
+  "records": [
+    {"id": "INV-L-001", "type": "invoice", "amount": "100.00"},
+    {"id": "INV-L-002", "type": "invoice", "amount": "250.50"},
+    {"id": "INV-L-003", "type": "invoice", "amount": "49.50"},
+    {"id": "PAY-L-001", "type": "payment", "amount": "400.00", "unstructured_remittance": "INV-L-001 INV-L-002 INV-L-003"}
+  ],
+  "relationships": [],
+  "expected_open_amounts": {"INV-L-001": "0.00", "INV-L-002": "0.00", "INV-L-003": "0.00"}
+}

@@ -1,0 +1,26 @@
+{
+  "fixture_version": "research-fixture-0.1",
+  "scenario_id": "CONSUMER-PARTIAL-REFUND",
+  "description": "A three-item purchase followed by return and refund of one item.",
+  "currency": "EUR",
+  "expected_valid": true,
+  "records": [
+    {"id": "SALE-C-001", "type": "sale", "amount": "300.00"},
+    {"id": "ITEM-C-A", "type": "sale_item", "amount": "100.00"},
+    {"id": "ITEM-C-B", "type": "sale_item", "amount": "120.00"},
+    {"id": "ITEM-C-C", "type": "sale_item", "amount": "80.00"},
+    {"id": "PAY-C-001", "type": "payment", "amount": "300.00"},
+    {"id": "RETURN-C-001", "type": "return", "amount": "120.00"},
+    {"id": "REFUND-C-001", "type": "refund", "amount": "120.00"}
+  ],
+  "relationships": [
+    {"source": "ITEM-C-A", "target": "SALE-C-001", "type": "part_of", "allocated_amount": "100.00"},
+    {"source": "ITEM-C-B", "target": "SALE-C-001", "type": "part_of", "allocated_amount": "120.00"},
+    {"source": "ITEM-C-C", "target": "SALE-C-001", "type": "part_of", "allocated_amount": "80.00"},
+    {"source": "PAY-C-001", "target": "SALE-C-001", "type": "settles", "allocated_amount": "300.00"},
+    {"source": "RETURN-C-001", "target": "ITEM-C-B", "type": "returns", "allocated_amount": "120.00"},
+    {"source": "REFUND-C-001", "target": "RETURN-C-001", "type": "refunds", "allocated_amount": "120.00"},
+    {"source": "REFUND-C-001", "target": "PAY-C-001", "type": "reverses_value_from", "allocated_amount": "120.00"}
+  ],
+  "expected_open_amounts": {"SALE-C-001": "0.00"}
+}

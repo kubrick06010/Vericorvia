@@ -1,0 +1,19 @@
+{
+  "fixture_version": "research-fixture-0.1",
+  "scenario_id": "PARTIAL-CREDIT-FINAL",
+  "description": "Partial settlement plus credit note plus final settlement.",
+  "currency": "EUR",
+  "expected_valid": true,
+  "records": [
+    {"id": "INV-P-001", "type": "invoice", "amount": "10000.00"},
+    {"id": "PAY-P-001", "type": "payment", "amount": "9700.00"},
+    {"id": "CRN-P-001", "type": "credit_note", "amount": "200.00"},
+    {"id": "PAY-P-002", "type": "payment", "amount": "100.00"}
+  ],
+  "relationships": [
+    {"source": "PAY-P-001", "target": "INV-P-001", "type": "partially_settles", "allocated_amount": "9700.00"},
+    {"source": "CRN-P-001", "target": "INV-P-001", "type": "credits", "allocated_amount": "200.00"},
+    {"source": "PAY-P-002", "target": "INV-P-001", "type": "settles", "allocated_amount": "100.00"}
+  ],
+  "expected_open_amounts": {"INV-P-001": "0.00"}
+}

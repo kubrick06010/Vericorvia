@@ -1,0 +1,15 @@
+{
+  "fixture_version": "research-fixture-0.1",
+  "scenario_id": "SIMPLE-SETTLEMENT",
+  "description": "Control case: one payment settles one invoice.",
+  "currency": "EUR",
+  "expected_valid": true,
+  "records": [
+    {"id": "INV-S-001", "type": "invoice", "amount": "125.00"},
+    {"id": "PAY-S-001", "type": "payment", "amount": "125.00"}
+  ],
+  "relationships": [
+    {"source": "PAY-S-001", "target": "INV-S-001", "type": "settles", "allocated_amount": "125.00"}
+  ],
+  "expected_open_amounts": {"INV-S-001": "0.00"}
+}

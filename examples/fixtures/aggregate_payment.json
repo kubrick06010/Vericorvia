@@ -1,0 +1,19 @@
+{
+  "fixture_version": "research-fixture-0.1",
+  "scenario_id": "AGGREGATE-PAYMENT",
+  "description": "One payment settles three invoices with explicit allocations.",
+  "currency": "EUR",
+  "expected_valid": true,
+  "records": [
+    {"id": "INV-A-001", "type": "invoice", "amount": "100.00"},
+    {"id": "INV-A-002", "type": "invoice", "amount": "250.50"},
+    {"id": "INV-A-003", "type": "invoice", "amount": "49.50"},
+    {"id": "PAY-A-001", "type": "payment", "amount": "400.00"}
+  ],
+  "relationships": [
+    {"source": "PAY-A-001", "target": "INV-A-001", "type": "settles", "allocated_amount": "100.00"},
+    {"source": "PAY-A-001", "target": "INV-A-002", "type": "settles", "allocated_amount": "250.50"},
+    {"source": "PAY-A-001", "target": "INV-A-003", "type": "settles", "allocated_amount": "49.50"}
+  ],
+  "expected_open_amounts": {"INV-A-001": "0.00", "INV-A-002": "0.00", "INV-A-003": "0.00"}
+}

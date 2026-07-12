@@ -48,6 +48,16 @@ ECTF would not replace ViDA, EN 16931, Peppol, ISO 20022, eIDAS/EUDI, payment sc
 
 Claims must identify a source, retrieval date, scope and confidence. Primary legal, standards-body and scheme-owner sources take precedence. Facts, interpretations and hypotheses must remain distinguishable. See [Research Plan](research/Research_Plan.md) and [Evidence Matrix](research/Evidence_Matrix.md).
 
+## Reproducible research checks
+
+Synthetic fixtures exercise simple settlement, aggregate payment, partial payment/credit, consumer refund and a deliberately lossy transformation:
+
+```bash
+python3 scripts/validate_fixtures.py
+```
+
+The fixture envelope and terminology are non-normative research tools. Passing them does not imply ECTF conformance or market-wide interoperability.
+
 ## Contributing
 
 The project welcomes corrections, counter-evidence, use cases and implementation experience. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md) before proposing changes.

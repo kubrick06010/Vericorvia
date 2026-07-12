@@ -12,6 +12,7 @@ The first MVP is an evidence package, not a software platform.
 - International comparison using the same rubric.
 - Cost-measurement protocol and evidence grades.
 - Decision memorandum testing H0–H3.
+- Synthetic fixtures and automated checks before any production-data pilot.
 
 ## Gate
 
