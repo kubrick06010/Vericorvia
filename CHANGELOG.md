@@ -16,3 +16,5 @@ All notable changes to ECTF will be recorded here.
 - Added a use-case register with explicit maturity and validation rules.
 - Added an official-documentation sample of SAP ERP/S/4HANA, Dynamics 365 Finance and Oracle Fusion bank interfaces.
 - Defined ERP transformation and clearing as separate conformance boundaries.
+- Added a common-rubric comparison of Singapore, Australia/New Zealand, Brazil and the United States.
+- Recorded international evidence against creating a new invoice network, tax-clearance platform or payment rail.

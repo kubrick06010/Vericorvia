@@ -35,7 +35,7 @@ ECTF would not replace ViDA, EN 16931, Peppol, ISO 20022, eIDAS/EUDI, payment sc
 
 ## Repository map
 
-- `research/` — research protocol, standards landscape, evidence register and normative coverage matrix.
+- `research/` — research protocol, standards landscape, international comparison, evidence register and normative coverage matrix.
 - `specification/` — future normative artifacts; currently gated by research.
 - `whitepaper/` — technical narrative and architecture.
 - `proposal/` — policy proposal and petition material.
