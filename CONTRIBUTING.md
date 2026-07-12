@@ -1,6 +1,6 @@
 # Contributing
 
-ECTF welcomes evidence that supports, narrows or contradicts its hypothesis.
+Vericorvia welcomes evidence that supports, narrows or contradicts its hypothesis.
 
 ## Useful contributions
 

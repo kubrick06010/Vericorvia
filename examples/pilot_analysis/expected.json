@@ -1,0 +1,70 @@
+{
+  "analysis_version": "pilot-analysis-0.1",
+  "boundary_observation_count": 4,
+  "case_count": 3,
+  "cost_event_count": 4,
+  "groups": [
+    {
+      "case_count": 1,
+      "conditional_count": 0,
+      "cost_event_count": 1,
+      "evidence_grade": "A",
+      "false_match_count": 0,
+      "flattened_count": 0,
+      "median_active_minutes": 1.0,
+      "median_elapsed_hours": 0.1,
+      "occurrence_count": 1,
+      "p90_active_minutes": 1.0,
+      "preserved_count": 1,
+      "reinterpreted_count": 0,
+      "scenario_code": "DC-01",
+      "transported_only_count": 0,
+      "truncated_count": 0,
+      "unknown_count": 0,
+      "unsupported_count": 0
+    },
+    {
+      "case_count": 1,
+      "conditional_count": 0,
+      "cost_event_count": 1,
+      "evidence_grade": "B",
+      "false_match_count": 0,
+      "flattened_count": 1,
+      "median_active_minutes": 12.0,
+      "median_elapsed_hours": 2.0,
+      "occurrence_count": 1,
+      "p90_active_minutes": 12.0,
+      "preserved_count": 0,
+      "reinterpreted_count": 0,
+      "scenario_code": "DC-01",
+      "transported_only_count": 0,
+      "truncated_count": 0,
+      "unknown_count": 0,
+      "unsupported_count": 0
+    },
+    {
+      "case_count": 1,
+      "conditional_count": 0,
+      "cost_event_count": 2,
+      "evidence_grade": "A",
+      "false_match_count": 0,
+      "flattened_count": 1,
+      "median_active_minutes": 15.0,
+      "median_elapsed_hours": 2.0,
+      "occurrence_count": 2,
+      "p90_active_minutes": 20.0,
+      "preserved_count": 1,
+      "reinterpreted_count": 0,
+      "scenario_code": "DC-02",
+      "transported_only_count": 0,
+      "truncated_count": 0,
+      "unknown_count": 0,
+      "unsupported_count": 0
+    }
+  ],
+  "limitations": [
+    "Groups are separated by scenario and evidence grade.",
+    "Nearest-rank p90 is descriptive and should not be interpreted for small samples.",
+    "The output does not infer H0-H3; apply the pre-registered rubric with normative evidence."
+  ]
+}

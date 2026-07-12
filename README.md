@@ -1,22 +1,24 @@
-# European Commercial Traceability Framework (ECTF)
+# Vericorvia
 
-ECTF is an open research and standards-development initiative investigating whether Europe has an interoperability gap between commercial events, fiscal documents, accounting records and financial settlement.
+**European Commercial–Financial Traceability Initiative**
 
-> **Provisional name:** ECTF is a working title. It does not claim trademark availability, institutional endorsement or formal standards status. See the [preliminary naming review](research/Naming_Clearance.md).
+Vericorvia is an open research and standards-development initiative investigating whether Europe has an interoperability gap between commercial events, fiscal documents, accounting records and financial settlement.
+
+> **Independent initiative:** Vericorvia is the project's adopted distinctive name following a preliminary availability review. This does not claim trademark registration, institutional endorsement or formal standards status. See the [name availability review](research/Naming_Clearance.md).
 
 ## Status
 
 **Research phase — no standard has been proposed or endorsed.**
 
-ECTF currently treats its central claim as a hypothesis to be tested:
+Vericorvia currently treats its central claim as a hypothesis to be tested:
 
 > Existing European standards and infrastructures may not provide a portable, end-to-end way to link a commercial transaction across order, fulfilment, invoice, tax reporting, payment, reconciliation, adjustment and audit.
 
-The project will first determine whether that gap exists, how much of it is already covered, and whether a new framework is justified. A negative or partial result is valid: ECTF could become a profile, implementation guide or recommendation rather than a new standard.
+The project will first determine whether that gap exists, how much of it is already covered, and whether a new framework is justified. A negative or partial result is valid: Vericorvia could become a profile, implementation guide or recommendation rather than a new standard.
 
 ## Intended contribution
 
-ECTF would not replace ViDA, EN 16931, Peppol, ISO 20022, eIDAS/EUDI, payment schemes, bank systems or ERP platforms. If the evidence supports proceeding, ECTF would define the smallest interoperable linking layer needed to preserve commercial context across those systems.
+Vericorvia would not replace ViDA, EN 16931, Peppol, ISO 20022, eIDAS/EUDI, payment schemes, bank systems or ERP platforms. If the evidence supports proceeding, Vericorvia would define the smallest interoperable linking layer needed to preserve commercial context across those systems.
 
 ## Workstreams
 
@@ -58,9 +60,10 @@ Synthetic fixtures exercise simple settlement, aggregate payment, partial paymen
 ```bash
 python3 scripts/validate_fixtures.py
 python3 scripts/validate_pilot_templates.py
+python3 scripts/analyse_pilot.py examples/pilot_analysis --expect examples/pilot_analysis/expected.json
 ```
 
-The fixture envelope and terminology are non-normative research tools. Passing them does not imply ECTF conformance or market-wide interoperability.
+The fixture envelope and terminology are non-normative research tools. Passing them does not imply Vericorvia conformance or market-wide interoperability.
 
 ## Contributing
 
@@ -72,4 +75,4 @@ Documentation is offered under CC BY 4.0. Code and machine-readable schemas are 
 
 ## Independence
 
-ECTF is an independent project. It is not affiliated with or endorsed by the European Union, the European Central Bank, the European Payments Council, CEN, ISO or OpenPeppol.
+Vericorvia is an independent project. It is not affiliated with or endorsed by the European Union, the European Central Bank, the European Payments Council, CEN, ISO or OpenPeppol.

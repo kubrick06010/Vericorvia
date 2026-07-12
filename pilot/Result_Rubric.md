@@ -1,4 +1,4 @@
-# ECTF pilot result and decision rubric
+# Vericorvia pilot result and decision rubric
 
 Freeze this rubric before confirmatory cases. A conclusion requires both observed evidence and normative analysis; neither alone is sufficient.
 
@@ -38,9 +38,9 @@ Choose the lowest intervention that satisfies the validated requirement:
 4. open mapping and test tooling;
 5. implementation profile/conformance agreement using existing extension points;
 6. change request to an existing standard or scheme;
-7. new ECTF normative component only for a residual requirement without a viable home.
+7. new Vericorvia normative component only for a residual requirement without a viable home.
 
-## Minimum evidence for a normative ECTF component
+## Minimum evidence for a normative Vericorvia component
 
 All conditions must hold:
 

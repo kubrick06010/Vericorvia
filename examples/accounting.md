@@ -1,6 +1,6 @@
 # Accounting Use Case: Partial Payment, Deduction and Residual Item
 
-**Status:** research scenario, not an ECTF design
+**Status:** research scenario, not an Vericorvia design
 
 ## Purpose
 
@@ -71,4 +71,4 @@ Supplier cash application/GL
 
 ## Falsification value
 
-If current Peppol, ISO 20022/SEPA and common ERP interfaces preserve the complete sequence reproducibly, ECTF should document that implementation pattern instead of defining new events.
+If current Peppol, ISO 20022/SEPA and common ERP interfaces preserve the complete sequence reproducibly, Vericorvia should document that implementation pattern instead of defining new events.

@@ -1,6 +1,6 @@
-# ECTF pilot study protocol
+# Vericorvia pilot study protocol
 
-**Protocol ID:** ECTF-PILOT-001
+**Protocol ID:** Vericorvia-PILOT-001
 **Version:** 0.1-draft
 **Registration status:** not registered; freeze and timestamp before enrolment
 

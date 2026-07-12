@@ -1,4 +1,6 @@
-# European Commercial Traceability Framework (ECTF)
+# Vericorvia
+
+**European Commercial–Financial Traceability Initiative**
 
 ## Executive summary for institutional consultation
 
@@ -23,7 +25,7 @@ The most important cases to test are:
 - consumer proof of purchase;
 - migration between banks, ERP systems or providers.
 
-ECTF recommends a 12–18 month European research and pilot programme—not a new technical mandate.
+Vericorvia recommends a 12–18 month European research and pilot programme—not a new technical mandate.
 
 The programme should:
 
@@ -43,7 +45,7 @@ The final decision should choose the least expansive effective option:
 4. an extension or profile within existing standards;
 5. only as a last resort, a narrowly scoped new framework.
 
-ECTF must not become a central database of European purchases and payments. Transaction content should remain with organisations that already have a lawful reason to hold it. Consumers should not have to disclose complete bank histories, and tax data should not be reused for unrelated commercial profiling.
+Vericorvia must not become a central database of European purchases and payments. Transaction content should remain with organisations that already have a lawful reason to hold it. Consumers should not have to disclose complete bank histories, and tax data should not be reused for unrelated commercial profiling.
 
 Success does not require creating a standard. A reliable finding that existing mechanisms are sufficient would also be a successful outcome.
 

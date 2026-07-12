@@ -5,11 +5,11 @@
 
 ## Context
 
-ECTF could overlap with active European legal, invoicing, payment, identity and data-sharing frameworks. Beginning with a data model or identifier would risk duplicating existing mechanisms and biasing the research.
+Vericorvia could overlap with active European legal, invoicing, payment, identity and data-sharing frameworks. Beginning with a data model or identifier would risk duplicating existing mechanisms and biasing the research.
 
 ## Decision
 
-ECTF will treat the interoperability gap as a falsifiable hypothesis. Normative design is gated by the phase-one exit criteria in `research/Research_Plan.md`.
+Vericorvia will treat the interoperability gap as a falsifiable hypothesis. Normative design is gated by the phase-one exit criteria in `research/Research_Plan.md`.
 
 ## Consequences
 

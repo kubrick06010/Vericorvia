@@ -12,7 +12,7 @@ Determine whether a material, addressable interoperability gap exists between Eu
 - **H1 — material gap:** no existing combination provides portable end-to-end linkage with adequate adoption and retention.
 - **H2 — implementation gap:** the required data structures exist, but profiles, mappings, incentives or implementation practices are missing.
 - **H3 — coverage gap:** existing mechanisms solve the problem for some actors or lifecycle stages but not others.
-- **H0 — no material gap:** existing standards and infrastructures already solve the stated problem sufficiently; ECTF should not define a new framework.
+- **H0 — no material gap:** existing standards and infrastructures already solve the stated problem sufficiently; Vericorvia should not define a new framework.
 
 ## 3. Unit of analysis
 
@@ -70,7 +70,7 @@ Compare at least Singapore, Australia/New Zealand, Brazil and the United States 
 
 ### Stage E — cost evidence
 
-Define measurable activities: document retrieval, manual matching, exception handling, duplicate storage, audit sampling and failed reconciliation. Separate published measurements from ECTF estimates.
+Define measurable activities: document retrieval, manual matching, exception handling, duplicate storage, audit sampling and failed reconciliation. Separate published measurements from Vericorvia estimates.
 
 ### Stage F — decision
 

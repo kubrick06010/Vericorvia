@@ -1,6 +1,6 @@
 # SME Use Case: One Payment Settles Multiple Invoices
 
-**Status:** research scenario, not an ECTF design
+**Status:** research scenario, not an Vericorvia design
 
 ## Purpose
 
@@ -70,4 +70,4 @@ For a conformance test retain redacted copies of:
 
 ## Falsification value
 
-If this scenario works across representative banks and SME accounting systems using existing standards and ordinary commercial arrangements, ECTF should not introduce a new mechanism for multi-invoice reconciliation. If it fails, the exact boundary—not a general claim about “fragmentation”—becomes the candidate intervention point.
+If this scenario works across representative banks and SME accounting systems using existing standards and ordinary commercial arrangements, Vericorvia should not introduce a new mechanism for multi-invoice reconciliation. If it fails, the exact boundary—not a general claim about “fragmentation”—becomes the candidate intervention point.

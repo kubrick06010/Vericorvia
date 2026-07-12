@@ -12,7 +12,7 @@
 | ERP behavior sampled | Official SAP, Dynamics and Oracle documentation | Desk evidence only | Raw payload → transformation → staging → clearing → export tests. |
 | Three representative workflows | Five protocols and five synthetic fixtures with automated invariant checks | Synthetic validation only | Reproducible real-system evidence bundles. |
 | International alternatives | Singapore, AU/NZ, Brazil and US baseline | Initial landscape | Deeper payment/ERP linkage and adoption evidence. |
-| Costs quantified | Measurement protocol and external benchmarks | Not ECTF-specific | Direct observations and controlled comparisons. |
+| Costs quantified | Measurement protocol and external benchmarks | Not Vericorvia-specific | Direct observations and controlled comparisons. |
 | Privacy/security model | Preliminary threat model, prohibited defaults and pilot gates | Partial | Flow-specific controller/legal-basis analysis, retention law and DPIA with real pilot design. |
 | Naming collision checked | Preliminary exact-name and acronym review documented | Weak | Interactive EUIPO/TMview and WIPO searches, relevant classes, company/project/domain checks and professional review. |
 | Pilot protocol operationalised | Participation brief, protocol, data plan, DPIA screen, scoring rubric and validated blank instruments | Instrument-ready | Approved participants, frozen registration, real-system execution and independent reproduction. |
@@ -28,4 +28,4 @@ This weighting is an inference from current evidence, not a formal result.
 
 ## Gate decision
 
-Do not begin a normative ECTF data model yet. It is reasonable to prepare non-normative terminology and test fixtures, but any new identifier, event or API would currently risk encoding an unproven solution.
+Do not begin a normative Vericorvia data model yet. It is reasonable to prepare non-normative terminology and test fixtures, but any new identifier, event or API would currently risk encoding an unproven solution.

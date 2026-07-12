@@ -1,6 +1,6 @@
 # Security policy
 
-ECTF is currently a research and specification project, not a production service. Please do not submit real invoices, bank records, identifiers, credentials, personal data or confidential business information.
+Vericorvia is currently a research and specification project, not a production service. Please do not submit real invoices, bank records, identifiers, credentials, personal data or confidential business information.
 
 ## Reporting
 
@@ -10,5 +10,5 @@ If public disclosure could create a concrete risk, contact the maintainers priva
 
 ## Scope
 
-Security review currently covers repository content, synthetic fixtures and architectural proposals. No claim is made that ECTF is suitable for production, regulatory compliance or processing personal data.
+Security review currently covers repository content, synthetic fixtures and architectural proposals. No claim is made that Vericorvia is suitable for production, regulatory compliance or processing personal data.
 

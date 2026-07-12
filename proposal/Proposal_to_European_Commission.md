@@ -2,7 +2,7 @@
 
 ## Research and pilot proposal to the European Commission
 
-**Project:** European Commercial Traceability Framework (ECTF)  
+**Project:** Vericorvia — European Commercial–Financial Traceability Initiative
 **Version:** 0.1.0-policy-research  
 **Date:** 2026-07-12  
 **Status:** consultation draft — not an institutional submission
@@ -41,7 +41,7 @@ Simple transactions are often well covered. The difficult cases include:
 - consumer proof of purchase after changing provider;
 - audit reconstruction after ERP or bank migration.
 
-ECTF proposes a research-first European initiative with four safeguards:
+Vericorvia proposes a research-first European initiative with four safeguards:
 
 1. **No duplication:** use existing standards and governance mechanisms first.
 2. **No central transaction database:** commercial and financial content should remain with actors that already have a lawful reason to hold it.
@@ -300,7 +300,7 @@ The programme should evaluate whether structured references remain intact throug
 
 ## Recommendation 4 — Reuse existing governance
 
-Where a gap belongs within EN 16931, Peppol, ISO 20022, EPC scheme rules, FIDA or EUDI, the result should be submitted through that organisation's change process. A separate ECTF specification should be a last resort.
+Where a gap belongs within EN 16931, Peppol, ISO 20022, EPC scheme rules, FIDA or EUDI, the result should be submitted through that organisation's change process. A separate Vericorvia specification should be a last resort.
 
 ## Recommendation 5 — Adopt privacy-preserving architecture principles
 
@@ -338,7 +338,7 @@ Potential participants include, subject to competence:
 - the EDPB/EDPS and national data-protection authorities for privacy guidance;
 - SME, consumer, accounting and audit representatives.
 
-This list does not presume that every body should own or endorse ECTF.
+This list does not presume that every body should own or endorse Vericorvia.
 
 ## 8.2 Representation
 
@@ -404,7 +404,7 @@ Scale only if benefits, proportionality, interoperability and rights protections
 
 # 10. Requested response from institutions and stakeholders
 
-At this stage, ECTF seeks:
+At this stage, Vericorvia seeks:
 
 - confirmation or correction of the problem definition;
 - identification of existing initiatives that already cover the requirements;

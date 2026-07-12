@@ -49,7 +49,7 @@ The symbols below are deliberately conservative:
 | Dispute dialogue | C through invoice status/reasons | O for bidirectional discussion in Invoice Response | Payment exceptions only | N/A | N/A | ? | Peppol explicitly sends some follow-up outside the profile. |
 | Accounting entry reference | D/C via accounting cost/reference | N/A | C in customer reporting | N/A | N/A | ? | Internal posting semantics and portable ledger links are unverified. |
 | Audit support documents | D/C through references or attachments | C | N/A | C for tax audit/reporting | D for signatures/seals/attributes | ? | Provenance and retention remain separate from mere attachment support. |
-| Persistent end-to-end transaction graph | ? | ? | ? | O as stated policy purpose | O as identity purpose | ? | Central ECTF hypothesis; no conclusion yet. |
+| Persistent end-to-end transaction graph | ? | ? | ? | O as stated policy purpose | O as identity purpose | ? | Central Vericorvia hypothesis; no conclusion yet. |
 
 ## Reference-level inventory
 

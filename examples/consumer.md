@@ -1,6 +1,6 @@
 # Consumer Use Case: Purchase Evidence and Refund
 
-**Status:** research scenario, not an ECTF design
+**Status:** research scenario, not an Vericorvia design
 
 ## Purpose
 
@@ -91,4 +91,4 @@ The consumer needs a verifiable relationship, not a public universal dossier con
 
 ## Falsification value
 
-If existing merchant, payment and portable-wallet mechanisms already satisfy these criteria across representative providers, ECTF should publish implementation guidance rather than define a new consumer evidence mechanism.
+If existing merchant, payment and portable-wallet mechanisms already satisfy these criteria across representative providers, Vericorvia should publish implementation guidance rather than define a new consumer evidence mechanism.

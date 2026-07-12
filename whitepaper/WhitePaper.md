@@ -1,4 +1,4 @@
-# European Commercial Traceability Framework (ECTF)
+# Vericorvia — European Commercial–Financial Traceability Initiative
 
 ## Research White Paper
 
@@ -10,7 +10,7 @@
 
 European commerce already relies on mature but independently governed systems for orders, electronic invoices, VAT reporting, payments, identity and accounting. EN 16931 defines invoice semantics; Peppol supplies document profiles and delivery; ViDA is making structured e-invoicing and transaction-level VAT reporting central to EU policy; ISO 20022 and SEPA carry payment and remittance data; banks return account information; ERP systems post and reconcile it; eIDAS/EUDI provides identity and trust capabilities; and FIDA is progressing toward governed access to wider financial data.
 
-ECTF investigates a narrower question: whether the relationships among those records remain structured, portable and verifiable when they cross organisational and technical boundaries. The hypothesis is not that Europe lacks invoice or payment identifiers. Current evidence contradicts that broad claim. The remaining candidate gap concerns cardinality, propagation, endpoint exposure, exception state, provenance and portability—particularly for aggregated or partial payments, deductions, credits, refunds and consumer evidence.
+Vericorvia investigates a narrower question: whether the relationships among those records remain structured, portable and verifiable when they cross organisational and technical boundaries. The hypothesis is not that Europe lacks invoice or payment identifiers. Current evidence contradicts that broad claim. The remaining candidate gap concerns cardinality, propagation, endpoint exposure, exception state, provenance and portability—particularly for aggregated or partial payments, deductions, credits, refunds and consumer evidence.
 
 This paper reports the current evidence and defines falsification tests. It does not yet recommend a new standard. The leading hypothesis is an implementation gap that might be addressed through profiles, mappings and conformance tooling. A limited coverage gap also remains plausible. A new framework becomes justified only if controlled pilots show that existing standards and extension mechanisms cannot meet material requirements at proportionate cost.
 
@@ -20,7 +20,7 @@ This paper reports the current evidence and defines falsification tests. It does
 - **Inference** means a reasoned interpretation of established facts.
 - **Hypothesis** means a proposition awaiting a specified test.
 - **Unknown** means evidence is absent or too weak.
-- “ECTF” refers to the research initiative unless a future normative artifact is explicitly identified.
+- “Vericorvia” refers to the research initiative unless a future normative artifact is explicitly identified.
 
 The repository evidence matrix, coverage matrix and decision gate are authoritative supporting artifacts. This narrative must be updated whenever those artifacts change.
 
@@ -212,7 +212,7 @@ EUDI provides identity, attribute, signature, seal and trust capabilities throug
 
 ## 4.8 FIDA
 
-FIDA is moving toward permission dashboards, data-sharing schemes and standardised APIs for customer-directed financial-data access beyond payment-account access. As of this paper's date, a provisional agreement and COREPER confirmation are recorded, but ECTF has not verified a final enacted act.
+FIDA is moving toward permission dashboards, data-sharing schemes and standardised APIs for customer-directed financial-data access beyond payment-account access. As of this paper's date, a provisional agreement and COREPER confirmation are recorded, but Vericorvia has not verified a final enacted act.
 
 FIDA permission is not automatically GDPR consent or legal basis. Final FIDA interfaces should be reused where relevant rather than duplicated.
 
@@ -270,7 +270,7 @@ The same controlled payment is observed through bank UI, camt, API, CSV, MT940 a
 
 # 7. Relationship model requirements
 
-This chapter states test requirements, not a normative ECTF model.
+This chapter states test requirements, not a normative Vericorvia model.
 
 ## 7.1 Minimum properties
 
@@ -302,13 +302,13 @@ An economic allocation consumes an amount. An evidentiary relationship may point
 
 ## 7.4 Identity rule
 
-ECTF should reuse legal-entity, participant, document and payment identifiers. A new identifier is justified only for an object or relationship that existing schemes cannot identify safely. Cross-context correlation must be minimised.
+Vericorvia should reuse legal-entity, participant, document and payment identifiers. A new identifier is justified only for an object or relationship that existing schemes cannot identify safely. Cross-context correlation must be minimised.
 
 ---
 
 # 8. API and exchange requirements
 
-No ECTF API is yet proposed. Any future interface must first show why existing Peppol delivery, FIDA/PSD interfaces, bank APIs, ISO messages or file exchange cannot carry the required information.
+No Vericorvia API is yet proposed. Any future interface must first show why existing Peppol delivery, FIDA/PSD interfaces, bank APIs, ISO messages or file exchange cannot carry the required information.
 
 If an interface becomes necessary, minimum properties include:
 
@@ -329,7 +329,7 @@ If an interface becomes necessary, minimum properties include:
 
 ## 9.1 Reuse first
 
-Payment transaction IDs, PSP references, remittance and return/inquiry datasets already have defined meanings. ECTF must not relabel them as commercial identifiers.
+Payment transaction IDs, PSP references, remittance and return/inquiry datasets already have defined meanings. Vericorvia must not relabel them as commercial identifiers.
 
 ## 9.2 Mapping test
 
@@ -357,7 +357,7 @@ The research must compare EN 16931:2026 with deployed Peppol and national profil
 2. clarified implementation guidance;
 3. a compliant CIUS or extension;
 4. a Peppol process/profile change;
-5. only then a separate ECTF artifact.
+5. only then a separate Vericorvia artifact.
 
 The model must preserve distinctions among invoice, order, despatch, receipt, contract, payment and supporting-document references. An open generic reference field is not sufficient if meaning/cardinality disappears.
 
@@ -365,7 +365,7 @@ The model must preserve distinctions among invoice, order, despatch, receipt, co
 
 # 11. ViDA compatibility
 
-ECTF must not alter VAT obligations or create a parallel report. Compatibility requires:
+Vericorvia must not alter VAT obligations or create a parallel report. Compatibility requires:
 
 - using the applicable EN 16931 baseline and allowed syntaxes;
 - respecting national and EU reporting requirements;
@@ -378,7 +378,7 @@ ECTF must not alter VAT obligations or create a parallel report. Compatibility r
 
 # 12. Open Finance compatibility
 
-ECTF should use final FIDA or payment-services APIs when they expose relevant data. It should not operate a parallel permission dashboard or financial-data intermediary.
+Vericorvia should use final FIDA or payment-services APIs when they expose relevant data. It should not operate a parallel permission dashboard or financial-data intermediary.
 
 Access must be purpose-specific. Permission and GDPR legal basis must be recorded separately. Derived transaction graphs can reveal sensitive behavior and must not be created merely because access to individual data points is permitted.
 
@@ -411,7 +411,7 @@ Peppol transport controls, bank authentication, eIDAS/EUDI signatures or seals a
 
 ## 14.1 Data minimisation architecture
 
-Transaction content stays with existing authoritative holders. ECTF should exchange opaque context-bound references or narrowly scoped claims when full documents are unnecessary.
+Transaction content stays with existing authoritative holders. Vericorvia should exchange opaque context-bound references or narrowly scoped claims when full documents are unnecessary.
 
 ## 14.2 Prohibited defaults
 
@@ -514,7 +514,7 @@ International evidence argues for reuse, mappings and conformance rather than ne
 
 ## 18.1 Cost categories
 
-The research separates baseline processing, format conversion, relationship lookup, exception handling, integration, controls, failure and transition. Only avoidable relationship/exception/integration costs support the ECTF case.
+The research separates baseline processing, format conversion, relationship lookup, exception handling, integration, controls, failure and transition. Only avoidable relationship/exception/integration costs support the Vericorvia case.
 
 ## 18.2 Measurement
 
@@ -540,7 +540,7 @@ The decision must select the least expansive effective option:
 2. **Implementation guidance / H2:** document configurations, mappings and adoption practices.
 3. **Conformance tooling / H2:** provide fixtures and loss detection across transformations.
 4. **Existing-standard profile or extension / H2–H3:** work through EN 16931, Peppol, EPC/ISO or FIDA governance.
-5. **Limited ECTF relationship specification / H3:** define only missing typed relationships and events.
+5. **Limited Vericorvia relationship specification / H3:** define only missing typed relationships and events.
 6. **New framework / H1:** only if all narrower routes fail the validated requirements.
 
 ## 19.2 Phase gates
@@ -584,7 +584,7 @@ The decision must select the least expansive effective option:
 
 ## 19.3 Current next action
 
-The next decisive evidence is a controlled raw-payload trace from payer ERP through bank and scheme to beneficiary interface, staging, clearing and audit export. Until that exists, ECTF remains a research initiative.
+The next decisive evidence is a controlled raw-payload trace from payer ERP through bank and scheme to beneficiary interface, staging, clearing and audit export. Until that exists, Vericorvia remains a research initiative.
 
 ---
 
@@ -597,7 +597,7 @@ Current evidence supports two provisional conclusions:
 1. significant functionality already exists and must be reused;
 2. optional features and endpoint transformations create plausible implementation and coverage gaps that deserve controlled testing.
 
-The project should continue, but advocacy for a new standard would be premature. ECTF's immediate value is methodological: a common lifecycle model, evidence discipline, cross-domain fixtures, transformation tests and a decision gate that permits the project to conclude that no new framework is needed.
+The project should continue, but advocacy for a new standard would be premature. Vericorvia's immediate value is methodological: a common lifecycle model, evidence discipline, cross-domain fixtures, transformation tests and a decision gate that permits the project to conclude that no new framework is needed.
 
 ---
 

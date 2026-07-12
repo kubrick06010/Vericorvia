@@ -10,7 +10,7 @@ Enable authorised actors to verify necessary relationships among commercial and 
 
 ## Architectural presumption
 
-ECTF should be a **linking and conformance framework**, not a transaction-content database.
+Vericorvia should be a **linking and conformance framework**, not a transaction-content database.
 
 Default pattern:
 
@@ -52,7 +52,7 @@ The relationship graph can be more sensitive than any individual document becaus
 | Tax/public authority | Statutory reporting/control | Function creep or access outside legal mandate. |
 | Auditor/adviser | Scoped assurance/service | Overbroad exports, uncontrolled local copies. |
 | EUDI/FIDA service actor | Identity or customer-directed data access | Permission confused with legal basis; credential correlation. |
-| ECTF conformance service | Validate schemas/mappings | Must not become a hidden transaction collector. |
+| Vericorvia conformance service | Validate schemas/mappings | Must not become a hidden transaction collector. |
 
 ## Threat catalogue
 
@@ -81,13 +81,13 @@ The relationship graph can be more sensitive than any individual document becaus
 
 ## GDPR control mapping
 
-| Principle / duty | ECTF research requirement |
+| Principle / duty | Vericorvia research requirement |
 |---|---|
 | Lawfulness, fairness, transparency | Identify controller, processor, purpose and Article 6 basis for each flow; do not treat framework participation as a blanket basis. |
 | Purpose limitation | Type each disclosure purpose and prevent unrelated reuse by default. |
 | Data minimisation | Exchange references or specific claims instead of complete documents whenever sufficient. |
 | Accuracy | Support correction, dispute and explicit supersession without erasing historical accountability. |
-| Storage limitation | Define retention by actor, evidence type and legal purpose; avoid ECTF-owned copies. |
+| Storage limitation | Define retention by actor, evidence type and legal purpose; avoid Vericorvia-owned copies. |
 | Integrity/confidentiality | Authenticate issuers, protect transport/storage, detect tampering and manage keys. |
 | Accountability | Log decisions and access proportionately; publish governance and conformance evidence. |
 | Data protection by design/default | Make the minimal flow the default profile; optional enrichment requires an explicit purpose. |
@@ -105,7 +105,7 @@ Primary legal source: [GDPR, Regulation (EU) 2016/679](https://eur-lex.europa.eu
 5. **Confidentiality:** data is visible only to required actors and purposes.
 6. **Availability/portability:** authorised actors can retrieve evidence despite provider change or failure.
 7. **Non-equivocation:** an issuer cannot present incompatible histories without detection where legally appropriate.
-8. **Unlinkability by default:** unrelated transactions should not become correlatable merely by adopting ECTF.
+8. **Unlinkability by default:** unrelated transactions should not become correlatable merely by adopting Vericorvia.
 
 ## Prohibited defaults
 
@@ -116,7 +116,7 @@ Primary legal source: [GDPR, Regulation (EU) 2016/679](https://eur-lex.europa.eu
 - Uploading raw production evidence to public conformance services.
 - Requiring consumers to disclose full bank statements.
 - Treating hashes, pseudonyms or encryption as automatic anonymisation.
-- Inferring consent from payment, invoice receipt or ECTF compatibility.
+- Inferring consent from payment, invoice receipt or Vericorvia compatibility.
 - Reusing tax-reporting access for unrelated commercial analytics.
 
 ## Pilot security and privacy gates

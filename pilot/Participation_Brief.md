@@ -1,8 +1,8 @@
-# ECTF pilot participation brief
+# Vericorvia pilot participation brief
 
 ## Purpose
 
-ECTF is studying whether transaction relationships survive the hand-offs among invoices, payment channels, bank interfaces, ERP/accounting systems, corrections and audit evidence. The study is designed to discover that existing standards already suffice as readily as it is designed to find a gap.
+Vericorvia is studying whether transaction relationships survive the hand-offs among invoices, payment channels, bank interfaces, ERP/accounting systems, corrections and audit evidence. The study is designed to discover that existing standards already suffice as readily as it is designed to find a gap.
 
 ## Participants sought
 
@@ -20,13 +20,13 @@ The target sample spans at least three EU/EEA jurisdictions, three bank/PSP prod
 
 Participants select one or more approved scenarios, complete a synthetic dry run, permit controlled observation of authorised cases, validate boundary findings and review the de-identified result. Typical involvement is two onboarding sessions, one or more test sessions and a findings review. Exact time and commercial arrangements must be agreed before enrolment.
 
-## What ECTF does not request
+## What Vericorvia does not request
 
-ECTF does not request public upload of invoices, account numbers, personal identifiers, contracts, credentials, production payloads or proprietary configurations. Public reporting uses synthetic examples, controlled classifications and aggregates. Participant quotations require separate approval.
+Vericorvia does not request public upload of invoices, account numbers, personal identifiers, contracts, credentials, production payloads or proprietary configurations. Public reporting uses synthetic examples, controlled classifications and aggregates. Participant quotations require separate approval.
 
 ## Independence and conflicts
 
-Funding, product interests, standards roles and other relevant relationships must be recorded. Participation does not imply endorsement of ECTF, and ECTF does not certify products. Vendors must not review competing products' confidential evidence.
+Funding, product interests, standards roles and other relevant relationships must be recorded. Participation does not imply endorsement of Vericorvia, and Vericorvia does not certify products. Vendors must not review competing products' confidential evidence.
 
 ## Entry conditions
 

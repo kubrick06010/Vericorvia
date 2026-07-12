@@ -1,6 +1,6 @@
 # Banking Use Case: Beneficiary Data Availability
 
-**Status:** research scenario, not an ECTF design
+**Status:** research scenario, not an Vericorvia design
 
 ## Purpose
 

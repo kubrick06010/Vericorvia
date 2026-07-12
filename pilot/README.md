@@ -1,4 +1,4 @@
-# ECTF pilot kit
+# Vericorvia pilot kit
 
 **Status:** non-normative research instruments; no participant is currently enrolled.
 

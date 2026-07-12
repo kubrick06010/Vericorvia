@@ -3,7 +3,7 @@
 **Status:** versioned baseline  
 **As of:** 2026-07-12
 
-| Component | Authority / owner | Baseline used | Primary concern | Relationship to ECTF research |
+| Component | Authority / owner | Baseline used | Primary concern | Relationship to Vericorvia research |
 |---|---|---|---|---|
 | ViDA | European Union | Directive (EU) 2025/516 and implementation programme | VAT e-invoicing and digital reporting | Establishes legal/fiscal scope and deadlines, not presumed commercial lifecycle coverage. |
 | EN 16931 | CEN / EU implementation ecosystem | EN 16931-1:2026; migration from 2017 edition pending | Semantic core of e-invoices | Source of invoice business terms and allowed extension/profile mechanisms. |

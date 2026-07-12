@@ -8,7 +8,7 @@ The repository content is technically ready for an initial research publication 
 - [ ] Confirm repository name and public/private visibility.
 - [ ] Confirm the public author/maintainer name and contact route.
 - [ ] Configure the desired Git author name and email before the publication commit.
-- [ ] Decide whether the provisional ECTF name is acceptable for research publication.
+- [ ] Decide whether the provisional Vericorvia name is acceptable for research publication.
 
 ## Replace placeholders
 

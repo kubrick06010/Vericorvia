@@ -1,9 +1,11 @@
 # Changelog
 
-All notable changes to ECTF will be recorded here.
+All notable changes to Vericorvia will be recorded here.
 
 ## Unreleased
 
+- Adopted the coined name Vericorvia after preliminary web, TMview, namespace, package and domain checks; removed the former acronym from current files, artifacts and the local project path.
+- Added a reproducible synthetic pilot-analysis fixture that keeps scenarios and evidence grades separate.
 - Established the research-first project structure.
 - Added the central hypothesis, evidence policy and initial governance.
 - Added the research protocol, evidence matrix and preliminary gap analysis.

@@ -43,7 +43,7 @@ The SCT rulebook:
 4. requires remittance data to pass through originator PSP, intermediaries and clearing/settlement mechanisms in full and without alteration;
 5. requires the beneficiary PSP to deliver received remittance data in full and without alteration.
 
-This means that a simple invoice-to-payment reference is not absent from SEPA. ECTF must not propose a replacement merely to solve that simple case.
+This means that a simple invoice-to-payment reference is not absent from SEPA. Vericorvia must not propose a replacement merely to solve that simple case.
 
 ## Extended Remittance Information option
 

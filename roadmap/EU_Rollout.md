@@ -11,7 +11,7 @@ This roadmap applies only if the research and pilot gates demonstrate a material
 | H0: no material gap | Publish evidence, improve awareness where useful and close the framework track. |
 | H2: implementation gap | Publish profiles, mappings, procurement guidance and conformance tooling through existing owners. |
 | H3: limited coverage gap | Propose narrowly scoped extensions through EN 16931, Peppol, EPC/ISO, FIDA or EUDI governance. |
-| H1: structural gap | Develop a limited ECTF candidate only after documenting why narrower mechanisms fail. |
+| H1: structural gap | Develop a limited Vericorvia candidate only after documenting why narrower mechanisms fail. |
 
 ## Stage 0 - Institutional routing
 
@@ -58,7 +58,7 @@ Only after Stage 2:
 - define certification only if open test evidence is insufficient;
 - complete impact, SME, fundamental-rights and environmental assessments.
 
-**Gate:** Commission/institutional assessment under the appropriate legal process. ECTF itself cannot confer legal status.
+**Gate:** Commission/institutional assessment under the appropriate legal process. Vericorvia itself cannot confer legal status.
 
 ## Stage 4 - Scale and maintenance
 

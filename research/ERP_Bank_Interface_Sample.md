@@ -103,6 +103,6 @@ For each sampled configuration:
 8. Compare every source value and occurrence through all layers.
 9. Classify each field as preserved, flattened, truncated, conditional, unsupported or unknown.
 
-## Preliminary implication for ECTF
+## Preliminary implication for Vericorvia
 
-The sampled ERPs already solve significant portions of bank-statement ingestion and cash application. A future ECTF should not prescribe another bank-statement format. If live tests confirm a gap, the smaller intervention is more likely to be a conformance profile and typed cross-domain mapping—plus test fixtures—than a replacement for `camt` messages or ERP clearing engines.
+The sampled ERPs already solve significant portions of bank-statement ingestion and cash application. A future Vericorvia should not prescribe another bank-statement format. If live tests confirm a gap, the smaller intervention is more likely to be a conformance profile and typed cross-domain mapping—plus test fixtures—than a replacement for `camt` messages or ERP clearing engines.

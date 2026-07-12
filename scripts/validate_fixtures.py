@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate non-normative ECTF research fixtures using only Python stdlib."""
+"""Validate non-normative Vericorvia research fixtures using only Python stdlib."""
 
 from __future__ import annotations
 

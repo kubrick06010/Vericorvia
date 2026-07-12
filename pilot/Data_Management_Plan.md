@@ -1,4 +1,4 @@
-# ECTF pilot data management plan
+# Vericorvia pilot data management plan
 
 **Template status:** requires participant-specific legal and security approval.
 
@@ -6,7 +6,7 @@
 
 | Zone | Content | Location | Public |
 |---|---|---|---|
-| Z0 | Synthetic fixtures and blank instruments | ECTF repository | Yes |
+| Z0 | Synthetic fixtures and blank instruments | Vericorvia repository | Yes |
 | Z1 | De-identified classifications and aggregate metrics | Approved research workspace | After disclosure review |
 | Z2 | Pseudonymous event logs and local evidence manifests | Participant/research restricted store | No |
 | Z3 | Raw payloads, invoices, bank records, system logs and configurations | Participant-controlled evidence store | Never by default |

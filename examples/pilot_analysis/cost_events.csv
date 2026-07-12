@@ -1,0 +1,5 @@
+study_case_id,event_id,case_type,jurisdiction,organisation_band,source_format,systems_crossed,people_contacted,manual_touches,active_minutes,elapsed_hours,reference_available,reference_preserved,relationship_typed,outcome,error_value_band,evidence_grade,observer_id,timestamp_utc
+CASE-SYN-001,EVT-001,matching,ES,SME,structured_invoice,2,0,0,1,0.1,true,true,true,auto_resolved,none,A,OBS-01,2026-01-01T10:05:00Z
+CASE-SYN-002,EVT-002,matching,DE,SME,structured_invoice,3,1,2,12,2,true,true,false,manually_resolved,none,B,OBS-02,2026-01-01T11:10:00Z
+CASE-SYN-003,EVT-003,matching,FR,large,structured_invoice,3,1,2,10,1,true,true,false,manually_resolved,none,A,OBS-01,2026-01-01T12:10:00Z
+CASE-SYN-003,EVT-004,matching,FR,large,structured_invoice,3,1,3,20,3,true,true,false,manually_resolved,none,A,OBS-01,2026-01-01T12:20:00Z

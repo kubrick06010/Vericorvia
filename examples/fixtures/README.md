@@ -2,7 +2,7 @@
 
 These fixtures test whether relationships and balances survive a transformation. They contain no production, personal, bank or commercial data.
 
-They are **not** an ECTF schema proposal. The JSON envelope exists only to make research scenarios executable before the design gate is passed.
+They are **not** an Vericorvia schema proposal. The JSON envelope exists only to make research scenarios executable before the design gate is passed.
 
 ## Included scenarios
 

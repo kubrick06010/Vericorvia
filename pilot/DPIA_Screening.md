@@ -1,4 +1,4 @@
-# ECTF pilot DPIA screening
+# Vericorvia pilot DPIA screening
 
 This screening identifies when a full data protection impact assessment or equivalent review is required. It is not a DPIA and does not determine a lawful basis.
 

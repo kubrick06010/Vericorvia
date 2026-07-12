@@ -1,0 +1,5 @@
+study_case_id,boundary_id,sequence,source_system,target_system,relationship_type,occurrence_id,source_present,standard_transport_defined,actually_transported,structure_preserved,semantics_preserved,endpoint_available,retained_exportable,operationally_usable,classification,evidence_grade,local_evidence_reference,observer_id,timestamp_utc
+CASE-SYN-001,BANK-ERP,1,BANK-A,ERP-A,settles,OCC-001,true,true,true,true,true,true,true,true,preserved,A,SYN-EV-001,OBS-01,2026-01-01T10:00:00Z
+CASE-SYN-002,BANK-ERP,1,BANK-B,ERP-B,settles,OCC-002,true,true,true,false,true,true,true,false,flattened,B,SYN-EV-002,OBS-02,2026-01-01T11:00:00Z
+CASE-SYN-003,BANK-ERP,1,BANK-C,ERP-C,settles,OCC-003,true,true,true,true,true,true,true,true,preserved,A,SYN-EV-003,OBS-01,2026-01-01T12:00:00Z
+CASE-SYN-003,BANK-ERP,1,BANK-C,ERP-C,settles,OCC-004,true,true,true,false,true,true,true,false,flattened,A,SYN-EV-004,OBS-01,2026-01-01T12:01:00Z

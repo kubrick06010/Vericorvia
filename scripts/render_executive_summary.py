@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the ECTF institutional executive summary as a polished PDF."""
+"""Render the Vericorvia institutional executive summary as a polished PDF."""
 
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ from reportlab.platypus import (
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "proposal" / "Executive_Summary.md"
-OUTPUT = ROOT / "output" / "pdf" / "ECTF_Executive_Summary.pdf"
+OUTPUT = ROOT / "output" / "pdf" / "Vericorvia_Executive_Summary.pdf"
 
 NAVY = colors.HexColor("#12304A")
 BLUE = colors.HexColor("#176B87")
@@ -86,7 +86,7 @@ class NumberedDocTemplate(BaseDocTemplate):
             canvas.line(20 * mm, height - 16 * mm, width - 20 * mm, height - 16 * mm)
             canvas.setFillColor(MUTED)
             canvas.setFont("Helvetica", 7.5)
-            canvas.drawString(20 * mm, height - 12 * mm, "ECTF - Institutional consultation draft")
+            canvas.drawString(20 * mm, height - 12 * mm, "Vericorvia - Institutional consultation draft")
         canvas.setStrokeColor(colors.HexColor("#C7D6DC"))
         canvas.line(20 * mm, 14 * mm, width - 20 * mm, 14 * mm)
         canvas.setFillColor(MUTED)
@@ -207,8 +207,11 @@ def build_story() -> list[object]:
     story: list[object] = [Spacer(1, 6 * mm)]
 
     title = ascii_safe(lines[0].removeprefix("# "))
-    subtitle = ascii_safe(lines[2].removeprefix("## "))
+    descriptor = ascii_safe(lines[2].strip("*"))
+    subtitle = ascii_safe(lines[4].removeprefix("## "))
     story.append(Paragraph(title, style["cover_title"]))
+    story.append(Paragraph(descriptor, style["cover_subtitle"]))
+    story.append(Spacer(1, 4 * mm))
     story.append(Paragraph(subtitle, style["cover_subtitle"]))
     story.append(Spacer(1, 25 * mm))
     story.append(Paragraph("THE POLICY QUESTION", style["kicker"]))
@@ -219,7 +222,7 @@ def build_story() -> list[object]:
         )
     )
 
-    body_lines = lines[6:]
+    body_lines = lines[8:]
     index = 0
     bullet_buffer: list[str] = []
 
@@ -251,7 +254,7 @@ def build_story() -> list[object]:
     flush_bullets()
     story.append(
         Paragraph(
-            "Consultation draft. ECTF is independent and is not endorsed by any EU institution or standards body.",
+            "Consultation draft. Vericorvia is independent and is not endorsed by any EU institution or standards body.",
             style["footer_note"],
         )
     )
@@ -274,8 +277,8 @@ def main() -> None:
         rightMargin=20 * mm,
         topMargin=22 * mm,
         bottomMargin=20 * mm,
-        title="ECTF Executive Summary",
-        author="European Commercial Traceability Framework",
+        title="Vericorvia Executive Summary",
+        author="Vericorvia — European Commercial–Financial Traceability Initiative",
         subject="Institutional consultation draft",
     )
     doc.build(build_story())

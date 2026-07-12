@@ -1,6 +1,6 @@
 # Public website
 
-The static website publishes the project status, evidence, decisions, documents and contribution routes. It clearly states ECTF's independent status and research maturity.
+The static website publishes the project status, evidence, decisions, documents and contribution routes. It clearly states Vericorvia's independent status and research maturity.
 
 ## Preview locally
 

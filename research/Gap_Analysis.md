@@ -35,7 +35,7 @@ A gap would be material only if existing mechanisms cannot jointly and practical
 
 ## Falsification tests
 
-ECTF's central hypothesis should be rejected or narrowed if current standards, profiles and common implementations already:
+Vericorvia's central hypothesis should be rejected or narrowed if current standards, profiles and common implementations already:
 
 1. express the required relationships without proprietary extensions;
 2. preserve them through invoice and payment networks;

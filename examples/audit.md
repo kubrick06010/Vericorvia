@@ -1,6 +1,6 @@
 # Audit Use Case: Reconstructing Procure-to-Pay Evidence
 
-**Status:** research scenario, not an ECTF design
+**Status:** research scenario, not an Vericorvia design
 
 ## Purpose
 
@@ -73,4 +73,4 @@ For each node record:
 
 ## Falsification value
 
-If representative ERP, Peppol and bank configurations already export this graph with adequate integrity and portability, the ECTF intervention should be limited to profiling, conformance tests or guidance.
+If representative ERP, Peppol and bank configurations already export this graph with adequate integrity and portability, the Vericorvia intervention should be limited to profiling, conformance tests or guidance.

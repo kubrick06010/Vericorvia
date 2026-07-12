@@ -6,11 +6,11 @@
 
 ## Objective
 
-Measure the incremental cost caused by broken or unusable relationships among commercial documents, payments and accounting records. The study must not attribute all invoice-processing cost to the specific interoperability gap ECTF investigates.
+Measure the incremental cost caused by broken or unusable relationships among commercial documents, payments and accounting records. The study must not attribute all invoice-processing cost to the specific interoperability gap Vericorvia investigates.
 
 ## Cost boundary
 
-ECTF distinguishes:
+Vericorvia distinguishes:
 
 - **baseline processing cost:** work required even in a fully interoperable process;
 - **format cost:** capture or conversion from paper/PDF/unstructured input;
@@ -21,7 +21,7 @@ ECTF distinguishes:
 - **failure cost:** duplicate/incorrect payment, missed discount, late fee, write-off and recovery;
 - **transition cost:** parallel operation, training, migration and supplier/customer onboarding.
 
-Only relationship and avoidable exception/integration costs directly support the ECTF business case.
+Only relationship and avoidable exception/integration costs directly support the Vericorvia business case.
 
 ## Units of observation
 
@@ -139,7 +139,7 @@ A Commission evaluation of invoicing rules estimated about EUR 920 million in ad
 
 Source: [European Commission — Evaluation of invoicing rules](https://taxation-customs.ec.europa.eu/document/download/4d0c0038-dd3f-4c63-9163-0585fcad1166_en).
 
-The Commission's 2024 evaluation of Directive 2014/55/EU and current eInvoicing pages report continuing barriers to full automation and reuse. That supports further measurement but does not quantify the ECTF-specific gap.
+The Commission's 2024 evaluation of Directive 2014/55/EU and current eInvoicing pages report continuing barriers to full automation and reuse. That supports further measurement but does not quantify the Vericorvia-specific gap.
 
 Source: [European Commission — Report on Directive 2014/55/EU](https://single-market-economy.ec.europa.eu/publications/report-effects-directive-201455eu-internal-market-and-uptake-electronic-invoicing-public-procurement_en).
 
@@ -151,7 +151,7 @@ Source: [MBIE — Improving Government Payment Times and Uptake of eInvoicing](h
 
 ## Decision thresholds
 
-Before recommending an ECTF intervention, the study must show:
+Before recommending an Vericorvia intervention, the study must show:
 
 1. a reproducible relationship or exception cost after structured e-invoicing is already in place;
 2. concentration at identifiable cross-system boundaries;

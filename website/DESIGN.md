@@ -8,10 +8,10 @@ Editorial European research site: true white background, deep navy type, teal ac
 
 ## Allowed first-viewport copy
 
-- ECTF
+- Vericorvia
 - Research, White paper, Policy proposal, Roadmap, Contribute
 - Can Europe preserve the relationship between a commercial event, its invoice, its payment and its accounting evidence?
-- ECTF is an independent research initiative examining whether Europe's legal and technical framework can reliably preserve the link between commercial events, invoices, payments and accounting evidence across systems and borders.
+- Vericorvia is an independent research initiative examining whether Europe's legal and technical framework can reliably preserve the link between commercial events, invoices, payments and accounting evidence across systems and borders.
 - This is evidence-first research, not an approved standard.
 - Read the evidence
 - Download executive summary

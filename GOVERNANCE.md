@@ -2,7 +2,7 @@
 
 ## Current phase
 
-ECTF begins as a maintainer-led research project. This is intentionally provisional. Governance must evolve before any artifact is labelled a specification or submitted to a public institution.
+Vericorvia begins as a maintainer-led research project. This is intentionally provisional. Governance must evolve before any artifact is labelled a specification or submitted to a public institution.
 
 ## Principles
 
@@ -25,4 +25,4 @@ ECTF begins as a maintainer-led research project. This is intentionally provisio
 
 `hypothesis` → `research draft` → `candidate` → `pilot` → `stable`
 
-No document may advance solely because it supports the ECTF thesis. Advancement depends on published acceptance criteria in the roadmap.
+No document may advance solely because it supports the Vericorvia thesis. Advancement depends on published acceptance criteria in the roadmap.

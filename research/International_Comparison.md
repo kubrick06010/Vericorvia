@@ -6,7 +6,7 @@
 
 ## Research question
 
-Do systems outside Europe already provide the commercial-to-financial traceability that ECTF is investigating, and what design or governance lessons can Europe reuse?
+Do systems outside Europe already provide the commercial-to-financial traceability that Vericorvia is investigating, and what design or governance lessons can Europe reuse?
 
 ## Comparison method
 
@@ -25,7 +25,7 @@ The comparison does not score central tax clearance, Peppol document exchange an
 
 ## Summary matrix
 
-| Jurisdiction | Primary model | Invoice exchange | Tax-authority role | Payment/remittance integration | Evidence relevant to ECTF | Current conclusion |
+| Jurisdiction | Primary model | Invoice exchange | Tax-authority role | Payment/remittance integration | Evidence relevant to Vericorvia | Current conclusion |
 |---|---|---|---|---|---|---|
 | Singapore | Nationwide Peppol-based InvoiceNow with phased GST data transmission | Structured B2B exchange through accredited providers and Peppol IDs | IRAS receives required invoice data from GST-registered businesses in phased rollout | Payment integration not established by the sources examined | Same network can support business exchange and tax submission, with grants/free SME solutions | Strong invoice/tax coordination; no proof yet of end-to-end bank/ERP evidence chain. |
 | Australia | Peppol eInvoicing under ATO Peppol Authority | Four-corner exchange through accredited access points | ATO states it does not receive or view exchanged eInvoices in its Peppol Authority role | Not established by the sources examined | Clear separation between network governance and tax-data possession | Strong transport/interoperability reference; not a demonstrated payment traceability solution. |
@@ -49,7 +49,7 @@ The sources show coordinated invoice exchange and tax submission. They do not de
 
 ### Reusable lesson
 
-A common delivery network, accredited intermediaries, directory identity and phased tax reporting can coexist. ECTF should test whether an extension/profile inside such infrastructure is sufficient before proposing another network.
+A common delivery network, accredited intermediaries, directory identity and phased tax reporting can coexist. Vericorvia should test whether an extension/profile inside such infrastructure is sufficient before proposing another network.
 
 Primary sources:
 
@@ -123,7 +123,7 @@ The sources demonstrate framework design and successful pilots, not ubiquitous a
 
 ### Reusable lesson
 
-ECTF may be more effective as a cross-network profile that defines typed links and conformance tests while allowing data to travel through the invoice network, payment message or a parallel remittance channel. This is a design hypothesis, not yet a recommendation.
+Vericorvia may be more effective as a cross-network profile that defines typed links and conformance tests while allowing data to travel through the invoice network, payment message or a parallel remittance channel. This is a design hypothesis, not yet a recommendation.
 
 Primary sources:
 
@@ -150,7 +150,7 @@ Primary sources:
 - Consistent settlement-status evidence independent of buyer-declared invoice status.
 - Portability across provider, bank and ERP changes.
 
-## Consequence for ECTF scope
+## Consequence for Vericorvia scope
 
 International evidence argues against creating a new invoice network, tax-clearance platform or payment rail. If the European gap is confirmed, the defensible scope is narrower:
 

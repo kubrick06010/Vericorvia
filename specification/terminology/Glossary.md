@@ -2,7 +2,7 @@
 
 **Status:** non-normative terminology for research and test fixtures
 
-Terms intentionally describe existing concepts without asserting that ECTF should standardise them.
+Terms intentionally describe existing concepts without asserting that Vericorvia should standardise them.
 
 ## Commercial obligation
 
@@ -94,7 +94,7 @@ Preservation of every value, occurrence, type and association required by a use 
 
 ## Conformance fixture
 
-A synthetic input and expected result used to test mappings or implementations. The current ECTF research fixtures validate hypotheses and are not normative protocol examples.
+A synthetic input and expected result used to test mappings or implementations. The current Vericorvia research fixtures validate hypotheses and are not normative protocol examples.
 
 ## Permission
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the public blank instruments in the ECTF pilot kit."""
+"""Validate the public blank instruments in the Vericorvia pilot kit."""
 
 from __future__ import annotations
 
