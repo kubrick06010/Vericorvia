@@ -26,3 +26,6 @@ All notable changes to ECTF will be recorded here.
 - Added a standard-library validator for cardinality, allocation, balance and expected-loss checks.
 - Added White Paper v0.1.0-research, integrating the evidence base into a gated technical narrative.
 - Added a selected primary-source BibTeX bibliography.
+- Added policy proposal v0.1.0-policy-research and a concise institutional executive summary.
+- Framed the immediate policy request as a time-limited research/pilot programme with an explicit no-action outcome.
+- Added a polished, reproducibly generated PDF edition of the institutional executive summary.
