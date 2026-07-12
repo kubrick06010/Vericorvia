@@ -14,3 +14,5 @@ All notable changes to ECTF will be recorded here.
 - Added an SME multi-invoice reconciliation conformance scenario.
 - Added consumer refund, accounting exception, audit reconstruction and banking-interface test protocols.
 - Added a use-case register with explicit maturity and validation rules.
+- Added an official-documentation sample of SAP ERP/S/4HANA, Dynamics 365 Finance and Oracle Fusion bank interfaces.
+- Defined ERP transformation and clearing as separate conformance boundaries.
