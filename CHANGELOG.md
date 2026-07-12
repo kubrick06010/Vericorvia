@@ -12,3 +12,5 @@ All notable changes to ECTF will be recorded here.
 - Traced SEPA remittance from payer instruction through beneficiary availability.
 - Identified ERI participation, bilateral-arrangement and customer-interface boundaries.
 - Added an SME multi-invoice reconciliation conformance scenario.
+- Added consumer refund, accounting exception, audit reconstruction and banking-interface test protocols.
+- Added a use-case register with explicit maturity and validation rules.
