@@ -29,3 +29,6 @@ All notable changes to ECTF will be recorded here.
 - Added policy proposal v0.1.0-policy-research and a concise institutional executive summary.
 - Framed the immediate policy request as a time-limited research/pilot programme with an explicit no-action outcome.
 - Added a polished, reproducibly generated PDF edition of the institutional executive summary.
+- Added gated pilot and conditional EU rollout roadmaps with stop, rollback and sunset criteria.
+- Added a responsive static project website with evidence, hypothesis, roadmap and contribution views.
+- Added the generated visual concept and an explicit website design system.
