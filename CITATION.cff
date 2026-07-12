@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite the repository and the exact release or commit reviewed."
+title: "European Commercial Traceability Framework (ECTF)"
+type: generic
+version: 0.1.0-draft
+date-released: 2026-07-12
+license: CC-BY-4.0
+repository-code: "https://github.com/OWNER/ECTF"
+abstract: "Evidence-first research into traceability gaps between European commercial, fiscal, accounting and financial flows."
+

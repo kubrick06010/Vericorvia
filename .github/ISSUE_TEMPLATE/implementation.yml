@@ -1,0 +1,41 @@
+name: Implementation or pilot observation
+description: Report a documented workflow, interoperability test or counterexample
+title: "[Implementation]: "
+labels: [implementation]
+body:
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      options: [Banking, ERP, Accounting, Audit, Invoicing, Payments, Public administration, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Actors and system boundary
+      description: Identify the workflow, jurisdiction, standards, systems and hand-off being assessed.
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Reproducible observation
+      description: Explain what was tested, the result and whether it supports H0, H1, H2 or H3.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting material
+      description: Link safe, anonymised or synthetic material and state its limitations.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data safety
+      options:
+        - label: All submitted data is synthetic, public, or safely anonymised and authorised for publication.
+          required: true
+

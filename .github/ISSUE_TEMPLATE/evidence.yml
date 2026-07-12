@@ -1,0 +1,41 @@
+name: Evidence or correction
+description: Add, narrow or contradict an ECTF factual proposition
+title: "[Evidence]: "
+labels: [evidence]
+body:
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Proposition
+      description: State the precise claim that this evidence supports, narrows or contradicts.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source
+      description: Provide a stable URL or document identifier.
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Version and access date
+      placeholder: "Version/publication: YYYY-MM-DD; accessed: YYYY-MM-DD"
+    validations:
+      required: true
+  - type: textarea
+    id: interpretation
+    attributes:
+      label: Relevance and limitations
+      description: Explain the system boundary, jurisdiction, interpretation and any limitations.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data safety
+      options:
+        - label: I have not included personal, confidential or commercially sensitive data.
+          required: true
+

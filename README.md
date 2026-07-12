@@ -2,6 +2,8 @@
 
 ECTF is an open research and standards-development initiative investigating whether Europe has an interoperability gap between commercial events, fiscal documents, accounting records and financial settlement.
 
+> **Provisional name:** ECTF is a working title. It does not claim trademark availability, institutional endorsement or formal standards status. See the [preliminary naming review](research/Naming_Clearance.md).
+
 ## Status
 
 **Research phase — no standard has been proposed or endorsed.**
