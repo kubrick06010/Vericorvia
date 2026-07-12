@@ -1,0 +1,14 @@
+# Changelog
+
+All notable changes to ECTF will be recorded here.
+
+## Unreleased
+
+- Established the research-first project structure.
+- Added the central hypothesis, evidence policy and initial governance.
+- Added the research protocol, evidence matrix and preliminary gap analysis.
+- Added a versioned standards landscape and lifecycle/reference coverage matrix.
+- Added difficult-case conformance scenarios and primary ViDA, Peppol and EPC sources.
+- Traced SEPA remittance from payer instruction through beneficiary availability.
+- Identified ERI participation, bilateral-arrangement and customer-interface boundaries.
+- Added an SME multi-invoice reconciliation conformance scenario.

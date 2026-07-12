@@ -1,0 +1,18 @@
+ECTF uses a dual-license model.
+
+Documentation, prose, diagrams and research material are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code, examples intended to execute, API definitions and machine-readable
+schemas are licensed under the Apache License, Version 2.0 (Apache-2.0):
+https://www.apache.org/licenses/LICENSE-2.0
+
+Unless a file states otherwise, these rules apply according to the file's nature.
+Contributors agree that their contributions are provided under the applicable
+license above. Third-party material remains under its original license and must
+be identified explicitly.
+
+SPDX identifiers:
+- Documentation: CC-BY-4.0
+- Code and schemas: Apache-2.0
