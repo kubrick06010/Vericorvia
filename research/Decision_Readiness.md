@@ -1,0 +1,30 @@
+# H0–H3 Decision Readiness
+
+**Status:** not ready for framework design
+
+**Date:** 2026-07-12
+
+| Decision requirement | Evidence available | Status | Missing proof |
+|---|---|---|---|
+| Current standards/law mapped | ViDA, EN 16931, Peppol, ISO 20022/SEPA and EUDI baseline | Partial | FIDA final status, EN 16931:2026 normative detail, national CIUS coverage. |
+| Reference/cardinality matrix | Initial invoice, order, status and remittance mapping | Partial | Full field-level 2026 mapping and difficult-case validation. |
+| Scheme transport traced | Ordinary SCT and ERI rulebook trace | Strong normative evidence | Actual bank-channel and endpoint behavior. |
+| ERP behavior sampled | Official SAP, Dynamics and Oracle documentation | Desk evidence only | Raw payload → transformation → staging → clearing → export tests. |
+| Three representative workflows | Five pilot-ready use-case protocols | Protocols only | Reproducible evidence bundles. |
+| International alternatives | Singapore, AU/NZ, Brazil and US baseline | Initial landscape | Deeper payment/ERP linkage and adoption evidence. |
+| Costs quantified | Measurement protocol and external benchmarks | Not ECTF-specific | Direct observations and controlled comparisons. |
+| Privacy/security model | Minimum-disclosure principles in scenarios | Early | DPIA-style threat model, legal basis, retention and controller roles. |
+| Naming collision checked | Exact phrase web discovery only | Weak | EUIPO/WIPO/company/project/domain checks. |
+
+## Current hypothesis weighting
+
+- **H0 — no material gap:** remains plausible for simple one-invoice/one-payment cases because Peppol/EN 16931 and SCT already define strong references and transport.
+- **H1 — material gap:** not established.
+- **H2 — implementation gap:** currently the leading hypothesis; transformations, optional ERI participation and endpoint exposure are documented boundaries.
+- **H3 — coverage gap:** also plausible for consumers, complex allocation, dispute and cross-provider portability.
+
+This weighting is an inference from current evidence, not a formal result.
+
+## Gate decision
+
+Do not begin a normative ECTF data model yet. It is reasonable to prepare non-normative terminology and test fixtures, but any new identifier, event or API would currently risk encoding an unproven solution.

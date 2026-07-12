@@ -18,3 +18,5 @@ All notable changes to ECTF will be recorded here.
 - Defined ERP transformation and clearing as separate conformance boundaries.
 - Added a common-rubric comparison of Singapore, Australia/New Zealand, Brazil and the United States.
 - Recorded international evidence against creating a new invoice network, tax-clearance platform or payment rail.
+- Added a direct-observation cost protocol separating format, relationship, exception and integration costs.
+- Added an explicit H0–H3 readiness gate; H2 currently leads but framework design remains unapproved.
