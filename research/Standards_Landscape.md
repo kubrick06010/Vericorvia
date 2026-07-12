@@ -14,7 +14,7 @@
 | SEPA SCT | European Payments Council | 2025 SCT Rulebook v1.1, effective 2025-10-05 | Euro credit-transfer scheme | Determines which ISO data crosses the scheme and under what obligations. |
 | Verification of Payee | EPC / EU Instant Payments Regulation context | EPC VOP rulebook in force from 2025-10-05 | Payee-name/account verification | Security control; does not establish invoice or commercial entitlement. |
 | eIDAS/EUDI | European Union | Regulation (EU) 2024/1183 and implementing acts | Identity, attributes and trust services | Candidate trust layer, not a commercial event model. |
-| FIDA / Open Finance | European Union legislative process | Final status must be checked before reliance | Access to financial data | Candidate data-access channel; scope and final obligations require current legal verification. |
+| FIDA / Open Finance | European Union legislative process | Provisional political agreement recorded; COREPER confirmation 2026-06-05; final act not yet verified | Access to financial data | Candidate data-access channel; do not treat the Commission proposal as final law. |
 
 ## Version-control rule
 

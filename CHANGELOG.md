@@ -20,3 +20,5 @@ All notable changes to ECTF will be recorded here.
 - Recorded international evidence against creating a new invoice network, tax-clearance platform or payment rail.
 - Added a direct-observation cost protocol separating format, relationship, exception and integration costs.
 - Added an explicit H0–H3 readiness gate; H2 currently leads but framework design remains unapproved.
+- Recorded FIDA's provisional legislative status and guarded against treating the 2023 proposal as final law.
+- Added a preliminary privacy/security threat model that prohibits central transaction storage and public resolvability by default.

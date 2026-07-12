@@ -6,14 +6,14 @@
 
 | Decision requirement | Evidence available | Status | Missing proof |
 |---|---|---|---|
-| Current standards/law mapped | ViDA, EN 16931, Peppol, ISO 20022/SEPA and EUDI baseline | Partial | FIDA final status, EN 16931:2026 normative detail, national CIUS coverage. |
+| Current standards/law mapped | ViDA, EN 16931, Peppol, ISO 20022/SEPA, EUDI and FIDA legislative status | Partial | FIDA final act, EN 16931:2026 normative detail, national CIUS coverage. |
 | Reference/cardinality matrix | Initial invoice, order, status and remittance mapping | Partial | Full field-level 2026 mapping and difficult-case validation. |
 | Scheme transport traced | Ordinary SCT and ERI rulebook trace | Strong normative evidence | Actual bank-channel and endpoint behavior. |
 | ERP behavior sampled | Official SAP, Dynamics and Oracle documentation | Desk evidence only | Raw payload → transformation → staging → clearing → export tests. |
 | Three representative workflows | Five pilot-ready use-case protocols | Protocols only | Reproducible evidence bundles. |
 | International alternatives | Singapore, AU/NZ, Brazil and US baseline | Initial landscape | Deeper payment/ERP linkage and adoption evidence. |
 | Costs quantified | Measurement protocol and external benchmarks | Not ECTF-specific | Direct observations and controlled comparisons. |
-| Privacy/security model | Minimum-disclosure principles in scenarios | Early | DPIA-style threat model, legal basis, retention and controller roles. |
+| Privacy/security model | Preliminary threat model, prohibited defaults and pilot gates | Partial | Flow-specific controller/legal-basis analysis, retention law and DPIA with real pilot design. |
 | Naming collision checked | Exact phrase web discovery only | Weak | EUIPO/WIPO/company/project/domain checks. |
 
 ## Current hypothesis weighting
