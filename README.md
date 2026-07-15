@@ -47,6 +47,7 @@ Vericorvia would not replace ViDA, EN 16931, Peppol, ISO 20022, eIDAS/EUDI, paym
 - `decisions/` — architecture and governance decision records.
 - `roadmap/` — phase gates, pilot and rollout planning.
 - `pilot/` — participant brief, study protocol, privacy/data controls, decision rubric and blank data instruments.
+- `dissemination/` — publication sequence, official routing map and pilot/expert outreach templates.
 - `website/` — future public project site.
 
 ## Evidence policy
