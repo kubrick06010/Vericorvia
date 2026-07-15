@@ -31,11 +31,11 @@
 | Bank compatibility | Official documentation sample and banking case | Desk evidence | Raw-to-endpoint and bank-to-ERP observations |
 | ERP compatibility | SAP/Dynamics/Oracle documentation sample and mapping boundaries | Desk evidence | Versioned transformations, clearing and export tests |
 | Citizen, SME, accounting, audit and banking examples | Five narrative cases and five synthetic fixtures | Proved as non-normative examples | Validate with representative users/systems |
-| Cost of document search and reconciliation | Direct-observation protocol, schema and external benchmarks | Instrument-ready | ECTF-specific observed data and controlled comparison |
+| Cost of document search and reconciliation | Direct-observation protocol, schema and external benchmarks | Instrument-ready | Vericorvia-specific observed data and controlled comparison |
 | Privacy and GDPR | Threat model, data management plan and DPIA screen | Partial | Participant-specific roles, lawful basis, retention and DPIA |
 | Security | Prohibited defaults, incident stops and repository policy | Partial | Flow-specific assessment and implementation testing |
 | Governance | Research governance, maturity labels and future normative gate | Proved for research | A normative governance home only if the design gate opens |
-| Technical white paper | `whitepaper/WhitePaper.md`: 20 chapters, appendices, 4,254 words | Partial | Expand to final 40–80-page evidence edition after empirical results; technical peer review |
+| Technical white paper | 20-chapter source plus 11 versioned evidence/pilot annexes; reproducible 56-page A4 research PDF with all pages populated and visually sampled | Proved as non-normative research edition | Add empirical results after pilots and obtain technical peer review before any final/normative edition |
 | Policy proposal | `proposal/Proposal_to_European_Commission.md`: 3,060 words; reproducible, visually reviewed 15-page A4 PDF | Proved as institutional draft | External policy/legal review and stable public release URL |
 | Executive summary | Markdown source plus visually reviewed two-page PDF | Proved | Replace local paths with stable public release URLs |
 | Parliament petition | Eligibility-gated draft and official-channel rules | Proved as template | Eligible petitioner, direct effect, personal submission and final-language review |

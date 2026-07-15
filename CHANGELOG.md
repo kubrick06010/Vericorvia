@@ -9,6 +9,7 @@ All notable changes to Vericorvia will be recorded here.
 - Added an official-channel routing map, controlled publication sequence, pilot outreach templates and an admissibility-gated Parliament petition draft.
 - Added a requirement-by-requirement completion audit separating proved artifacts from empirical, public-deployment and owner-decision gaps.
 - Added a reproducibly generated and visually reviewed 15-page PDF edition of the complete institutional policy proposal.
+- Added a reproducibly generated 56-page technical research edition compiling the white paper with versioned evidence and pilot annexes.
 - Established the research-first project structure.
 - Added the central hypothesis, evidence policy and initial governance.
 - Added the research protocol, evidence matrix and preliminary gap analysis.
