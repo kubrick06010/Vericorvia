@@ -2,14 +2,14 @@
 
 ## Stage 0 — owner decisions
 
-- use the authorised owner `kubrick06010` and private initial visibility;
+- use the authorised owner `kubrick06010`; repository became public on 2026-07-15 after private staging;
 - use the configured no-reply Git identity; configure security/conduct contacts before public visibility;
 - decide domain registration and public contact route;
 - correct Git author identity before public history is relied on.
 
 ## Stage 1 — research repository
 
-- private research repository published at `https://github.com/kubrick06010/Vericorvia`;
+- public research repository published at `https://github.com/kubrick06010/Vericorvia`;
 - GitHub Actions validates fixtures, blank pilot instruments and synthetic analysis;
 - tag an immutable `0.1.0-research` release;
 - publish the static website against the same commit only when public visibility is authorised;

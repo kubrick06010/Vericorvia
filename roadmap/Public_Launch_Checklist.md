@@ -5,7 +5,7 @@ The repository content is technically ready for an initial research publication 
 ## Required owner decisions
 
 - [x] Select `kubrick06010` as the GitHub owner.
-- [x] Confirm repository name `Vericorvia` and private initial visibility.
+- [x] Confirm repository name `Vericorvia`; publish publicly on 2026-07-15 after private staging.
 - [ ] Confirm the public maintainer contact route before public visibility.
 - [x] Configure local Git identity as `Humberto Amador A. <370368+kubrick06010@users.noreply.github.com>`.
 - [ ] Decide whether the provisional Vericorvia name is acceptable for research publication.
@@ -14,7 +14,7 @@ The repository content is technically ready for an initial research publication 
 
 - [x] Replace the owner placeholder in `CITATION.cff`.
 - [x] Replace the owner placeholder in `.github/ISSUE_TEMPLATE/config.yml`.
-- [ ] Add the private security and conduct-reporting contact or enable GitHub private vulnerability reporting.
+- [x] Enable GitHub private vulnerability reporting before public launch.
 - [ ] Add the definitive website and repository URLs where applicable.
 
 ## Repository controls
@@ -23,7 +23,7 @@ The repository content is technically ready for an initial research publication 
 - [x] Push `main` and confirm it as the default branch.
 - [ ] Enable branch protection or rulesets appropriate to the maintainer model.
 - [ ] Enable issue templates and Discussions only if maintainers can moderate them.
-- [ ] Enable secret scanning and dependency/security features available to the repository.
+- [x] Enable secret scanning, push protection and Dependabot security updates.
 - [x] Run the fixture, pilot-instrument and synthetic-analysis workflow successfully on GitHub Actions (run `29388850217`).
 - [ ] Create a draft `0.1.0-research` release only after links and citation metadata are correct.
 
@@ -33,7 +33,7 @@ The repository content is technically ready for an initial research publication 
 - [ ] Check external links and source access dates.
 - [ ] Confirm that “research”, “non-normative”, “synthetic” and independence disclaimers remain visible.
 - [ ] Confirm that the policy proposal does not overstate the current H0–H3 evidence.
-- [ ] Confirm that the website works from the chosen hosting base path.
+- [ ] Confirm that the website works from the chosen public hosting base path; repository publication does not itself deploy the website.
 - [ ] Record the publication decision and exact commit.
 
 ## Separate research gates

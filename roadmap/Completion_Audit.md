@@ -43,7 +43,7 @@
 | Pilot package | Protocol, participation brief, data/DPIA controls, rubric, CSV instruments and automated validation | Instrument-ready | Participants, approvals, pre-registration and execution |
 | Reproducible pilot analysis | Synthetic input, expected JSON and standard-library analyser | Proved on synthetic fixture | Disclosure-safe real aggregate dataset |
 | Public website | Responsive static implementation tested locally | Proved locally | Public hosting, stable URLs and live post-deployment check |
-| GitHub presence | Private `kubrick06010/Vericorvia`; `main` read back at commit `0e47873`; GitHub Actions run `29388850217` completed successfully | Proved for private publication | Public visibility, release and public website remain deliberately deferred |
+| GitHub presence | Public `kubrick06010/Vericorvia`; `main` synchronised; GitHub Actions successful; private vulnerability reporting, secret scanning, push protection and Dependabot security updates enabled | Proved for public repository | First immutable release and public website deployment remain pending |
 | Distinctive name | Vericorvia preliminary multi-surface availability review | Proved for provisional research use | Professional similarity/class search before registration/significant promotion |
 
 ## Automated verification commands
@@ -60,7 +60,7 @@ These commands prove only the stated fixture and instrument invariants. They do 
 
 ### Owner decisions
 
-1. Public maintainer contact route before changing visibility from private.
+1. Public maintainer contact route beyond GitHub issues/security reports, if desired.
 2. Domain registration and website hosting choice.
 3. Whether and when to create the first immutable research release.
 
