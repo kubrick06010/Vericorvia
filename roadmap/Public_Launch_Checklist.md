@@ -15,7 +15,7 @@ The repository content is technically ready for an initial research publication 
 - [x] Replace the owner placeholder in `CITATION.cff`.
 - [x] Replace the owner placeholder in `.github/ISSUE_TEMPLATE/config.yml`.
 - [x] Enable GitHub private vulnerability reporting before public launch.
-- [ ] Add the definitive website and repository URLs where applicable.
+- [x] Add the public repository and GitHub Pages URLs where applicable.
 
 ## Repository controls
 
@@ -33,8 +33,8 @@ The repository content is technically ready for an initial research publication 
 - [ ] Check external links and source access dates.
 - [ ] Confirm that “research”, “non-normative”, “synthetic” and independence disclaimers remain visible.
 - [ ] Confirm that the policy proposal does not overstate the current H0–H3 evidence.
-- [ ] Confirm that the website works from the chosen public hosting base path; repository publication does not itself deploy the website.
-- [ ] Record the publication decision and exact commit.
+- [x] Confirm that the website works from `https://kubrick06010.github.io/Vericorvia/`; the page and its CSS, JavaScript and favicon returned HTTP 200 on 2026-07-15.
+- [x] Record the public website deployment at commit `91be697` and GitHub Actions run `29391770515`.
 
 ## Separate research gates
 

@@ -7,6 +7,7 @@ All notable changes to Vericorvia will be recorded here.
 - Selected `kubrick06010` as repository owner, private initial visibility and a GitHub no-reply identity for publication.
 - Published the private repository, confirmed `main` as default and verified the initial GitHub Actions workflow successfully.
 - Changed the repository to public visibility after a tracked-content review; enabled private vulnerability reporting, secret scanning, push protection and Dependabot security updates.
+- Deployed the public project website through GitHub Pages and verified the page and static assets from the public base path.
 - Adopted the coined name Vericorvia after preliminary web, TMview, namespace, package and domain checks; removed the former acronym from current files, artifacts and the local project path.
 - Added a reproducible synthetic pilot-analysis fixture that keeps scenarios and evidence grades separate.
 - Added an official-channel routing map, controlled publication sequence, pilot outreach templates and an admissibility-gated Parliament petition draft.

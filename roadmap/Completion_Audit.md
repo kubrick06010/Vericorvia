@@ -4,7 +4,7 @@
 
 **Basis:** current `main` worktree, local runtime checks and hosting state
 
-**Overall result:** initiative foundation complete; empirical validation, final technical edition and public deployment incomplete
+**Overall result:** initiative foundation and public deployment complete; empirical validation and final technical edition incomplete
 
 ## Evaluation states
 
@@ -17,7 +17,7 @@
 
 | Requirement | Evidence inspected | State | What remains |
 |---|---|---|---|
-| Open and versioned initiative | Git history; `LICENSE`, `GOVERNANCE.md`, `CONTRIBUTING.md`, conduct/security policies and issue templates | Proved locally | Public remote and release are external/pending |
+| Open and versioned initiative | Public Git history; `LICENSE`, `GOVERNANCE.md`, `CONTRIBUTING.md`, conduct/security policies and issue templates | Proved publicly | First immutable research release remains pending |
 | Evidence-first method | Research plan, evidence matrix, evidence grades, H0–H3 gate and contrary-evidence rules | Proved as methodology | Apply it to real-system observations |
 | Identify interoperability boundaries | Standards landscape, coverage matrix, SEPA trace and ERP/bank documentation sample | Partial | Full 2026 field/version mapping, national CIUS sample and real endpoint evidence |
 | Demonstrate a material gap | Synthetic difficult cases and invariant validator | Not proved | Synthetic loss demonstrates a test method, not market prevalence or causation |
@@ -42,8 +42,8 @@
 | MVP roadmap, pilot and EU rollout | Gated roadmap documents with stop, rollback and sunset criteria | Proved as plans | Execute rather than infer completion from plans |
 | Pilot package | Protocol, participation brief, data/DPIA controls, rubric, CSV instruments and automated validation | Instrument-ready | Participants, approvals, pre-registration and execution |
 | Reproducible pilot analysis | Synthetic input, expected JSON and standard-library analyser | Proved on synthetic fixture | Disclosure-safe real aggregate dataset |
-| Public website | Responsive static implementation tested locally | Proved locally | Public hosting, stable URLs and live post-deployment check |
-| GitHub presence | Public `kubrick06010/Vericorvia`; `main` synchronised; GitHub Actions successful; private vulnerability reporting, secret scanning, push protection and Dependabot security updates enabled | Proved for public repository | First immutable release and public website deployment remain pending |
+| Public website | Responsive static implementation deployed at `https://kubrick06010.github.io/Vericorvia/`; page and static assets returned HTTP 200; Pages run `29391770515` succeeded | Proved publicly | Live rendered browser QA remains pending; first immutable release is separate |
+| GitHub presence | Public `kubrick06010/Vericorvia`; `main` synchronised; GitHub Actions successful; private vulnerability reporting, secret scanning, push protection and Dependabot security updates enabled | Proved for public repository | First immutable release remains pending |
 | Distinctive name | Vericorvia preliminary multi-surface availability review | Proved for provisional research use | Professional similarity/class search before registration/significant promotion |
 
 ## Automated verification commands
@@ -61,7 +61,7 @@ These commands prove only the stated fixture and instrument invariants. They do 
 ### Owner decisions
 
 1. Public maintainer contact route beyond GitHub issues/security reports, if desired.
-2. Domain registration and website hosting choice.
+2. Whether GitHub Pages remains the long-term host or a custom domain is adopted.
 3. Whether and when to create the first immutable research release.
 
 ### External evidence

@@ -10,9 +10,9 @@
 ## Stage 1 — research repository
 
 - public research repository published at `https://github.com/kubrick06010/Vericorvia`;
+- public static website deployed at `https://kubrick06010.github.io/Vericorvia/` from commit `91be697`;
 - GitHub Actions validates fixtures, blank pilot instruments and synthetic analysis;
 - tag an immutable `0.1.0-research` release;
-- publish the static website against the same commit only when public visibility is authorised;
 - open evidence/correction issues before general feature requests.
 
 ## Stage 2 — bounded peer review
