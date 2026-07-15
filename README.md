@@ -4,6 +4,8 @@
 
 Vericorvia is an open research and standards-development initiative investigating whether Europe has an interoperability gap between commercial events, fiscal documents, accounting records and financial settlement.
 
+Project website: [https://kubrick06010.github.io/Vericorvia/](https://kubrick06010.github.io/Vericorvia/)
+
 > **Independent initiative:** Vericorvia is the project's adopted distinctive name following a preliminary availability review. This does not claim trademark registration, institutional endorsement or formal standards status. See the [name availability review](research/Naming_Clearance.md).
 
 ## Status
