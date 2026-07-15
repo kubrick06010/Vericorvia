@@ -19,12 +19,12 @@ The repository content is technically ready for an initial research publication 
 
 ## Repository controls
 
-- [ ] Create the private remote repository without generated starter files.
-- [ ] Push `main` and confirm the default branch.
+- [x] Create private repository `kubrick06010/Vericorvia` without generated starter files.
+- [x] Push `main` and confirm it as the default branch.
 - [ ] Enable branch protection or rulesets appropriate to the maintainer model.
 - [ ] Enable issue templates and Discussions only if maintainers can moderate them.
 - [ ] Enable secret scanning and dependency/security features available to the repository.
-- [ ] Run the fixture workflow successfully on GitHub Actions.
+- [x] Run the fixture, pilot-instrument and synthetic-analysis workflow successfully on GitHub Actions (run `29388850217`).
 - [ ] Create a draft `0.1.0-research` release only after links and citation metadata are correct.
 
 ## Publication review
