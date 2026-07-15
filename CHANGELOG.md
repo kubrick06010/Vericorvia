@@ -7,6 +7,8 @@ All notable changes to Vericorvia will be recorded here.
 - Adopted the coined name Vericorvia after preliminary web, TMview, namespace, package and domain checks; removed the former acronym from current files, artifacts and the local project path.
 - Added a reproducible synthetic pilot-analysis fixture that keeps scenarios and evidence grades separate.
 - Added an official-channel routing map, controlled publication sequence, pilot outreach templates and an admissibility-gated Parliament petition draft.
+- Added a requirement-by-requirement completion audit separating proved artifacts from empirical, public-deployment and owner-decision gaps.
+- Added a reproducibly generated and visually reviewed 15-page PDF edition of the complete institutional policy proposal.
 - Established the research-first project structure.
 - Added the central hypothesis, evidence policy and initial governance.
 - Added the research protocol, evidence matrix and preliminary gap analysis.

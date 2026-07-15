@@ -66,6 +66,8 @@ python3 scripts/analyse_pilot.py examples/pilot_analysis --expect examples/pilot
 
 The fixture envelope and terminology are non-normative research tools. Passing them does not imply Vericorvia conformance or market-wide interoperability.
 
+Current completion and evidence gaps are tracked in the [requirement-by-requirement completion audit](roadmap/Completion_Audit.md).
+
 ## Contributing
 
 The project welcomes corrections, counter-evidence, use cases and implementation experience. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md) before proposing changes.
