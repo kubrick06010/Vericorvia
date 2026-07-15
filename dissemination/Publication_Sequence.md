@@ -2,8 +2,8 @@
 
 ## Stage 0 — owner decisions
 
-- choose GitHub owner/organisation, repository visibility and maintainer identity;
-- replace `OWNER` placeholders and configure security/conduct contacts;
+- use the authorised owner `kubrick06010` and private initial visibility;
+- use the configured no-reply Git identity; configure security/conduct contacts before public visibility;
 - decide domain registration and public contact route;
 - correct Git author identity before public history is relied on.
 

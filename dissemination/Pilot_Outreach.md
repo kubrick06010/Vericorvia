@@ -12,7 +12,7 @@ Would you be willing to review one bounded workflow or evidence claim in your ar
 
 Useful outcomes include: a primary-source correction, a counterexample showing the problem is already solved, a documented product/channel limitation, or interest in a controlled pilot.
 
-[Repository URL]
+https://github.com/kubrick06010/Vericorvia
 
 ## Pilot expression-of-interest message
 

@@ -43,7 +43,7 @@
 | Pilot package | Protocol, participation brief, data/DPIA controls, rubric, CSV instruments and automated validation | Instrument-ready | Participants, approvals, pre-registration and execution |
 | Reproducible pilot analysis | Synthetic input, expected JSON and standard-library analyser | Proved on synthetic fixture | Disclosure-safe real aggregate dataset |
 | Public website | Responsive static implementation tested locally | Proved locally | Public hosting, stable URLs and live post-deployment check |
-| GitHub presence | Templates, Actions workflow, citation and launch checklist | Prepared, not deployed | Select owner/visibility/identity; replace `OWNER`; create remote, push and verify Actions |
+| GitHub presence | Owner `kubrick06010`, private visibility and no-reply Git identity selected; templates, Actions, citation and launch checklist prepared | Publication authorised, not yet verified | Create remote, push `main` and verify Actions/readback |
 | Distinctive name | Vericorvia preliminary multi-surface availability review | Proved for provisional research use | Professional similarity/class search before registration/significant promotion |
 
 ## Automated verification commands

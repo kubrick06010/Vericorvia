@@ -4,22 +4,22 @@ The repository content is technically ready for an initial research publication 
 
 ## Required owner decisions
 
-- [ ] Select the GitHub account or organisation that will own the repository.
-- [ ] Confirm repository name and public/private visibility.
-- [ ] Confirm the public author/maintainer name and contact route.
-- [ ] Configure the desired Git author name and email before the publication commit.
+- [x] Select `kubrick06010` as the GitHub owner.
+- [x] Confirm repository name `Vericorvia` and private initial visibility.
+- [ ] Confirm the public maintainer contact route before public visibility.
+- [x] Configure local Git identity as `Humberto Amador A. <370368+kubrick06010@users.noreply.github.com>`.
 - [ ] Decide whether the provisional Vericorvia name is acceptable for research publication.
 
 ## Replace placeholders
 
-- [ ] Replace `OWNER` in `CITATION.cff`.
-- [ ] Replace `OWNER` in `.github/ISSUE_TEMPLATE/config.yml`.
+- [x] Replace the owner placeholder in `CITATION.cff`.
+- [x] Replace the owner placeholder in `.github/ISSUE_TEMPLATE/config.yml`.
 - [ ] Add the private security and conduct-reporting contact or enable GitHub private vulnerability reporting.
 - [ ] Add the definitive website and repository URLs where applicable.
 
 ## Repository controls
 
-- [ ] Create the remote repository without generated starter files.
+- [ ] Create the private remote repository without generated starter files.
 - [ ] Push `main` and confirm the default branch.
 - [ ] Enable branch protection or rulesets appropriate to the maintainer model.
 - [ ] Enable issue templates and Discussions only if maintainers can moderate them.
