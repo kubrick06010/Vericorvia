@@ -4,6 +4,7 @@ All notable changes to Vericorvia will be recorded here.
 
 ## Unreleased
 
+- Added a reproducible Docker experiment on how Odoo 18 with the OCA modules imports invoice allocations from synthetic camt.053 statements. Structured invoice references and amounts per invoice are lost at import.
 - Corrected the FIDA status: a provisional agreement and COREPER confirmation had been attributed to FIDA, but the cited Council document records them for the retail investment files. Recorded the Commission's November 2026 intention to withdraw the FIDA proposal.
 - Recorded SCT Rulebook v1.2, effective 2026-09-30, which changes only the address element.
 - Pilot analyser 0.2: analyses only complete cases, separates confirmatory from exploratory cases, and rejects uncontrolled outcomes, missing occurrences and contradictory `preserved` classifications.
