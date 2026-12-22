@@ -1,0 +1,14 @@
+trytond==8.2.6
+proteus==8.2.0
+trytond-account==8.2.3
+trytond-account-invoice==8.2.0
+trytond-account-product==8.2.0
+trytond-account-statement==8.2.1
+trytond-account-statement-rule==8.2.0
+trytond-account-statement-sepa==8.2.0
+trytond-bank==8.2.0
+trytond-company==8.2.1
+trytond-country==8.2.0
+trytond-currency==8.2.0
+trytond-party==8.2.3
+trytond-product==8.2.1

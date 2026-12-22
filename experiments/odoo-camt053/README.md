@@ -34,7 +34,7 @@ The excess in finding 4 has a separate cause in `account_reconcile_oca`: after e
 
 ## Effect of correcting both causes
 
-The experiment was repeated on 2026-12-23 with local corrections that had not been submitted upstream. These runs are not part of `results/`.
+The experiment was repeated on 2026-12-23 with corrections proposed upstream for [reconciliation](https://github.com/OCA/account-reconcile/pull/1125) and [import](https://github.com/OCA/bank-statement-import/pull/1105), not yet reviewed. These runs are not part of `results/`.
 
 | Scenario | Published modules | Corrected modules |
 |---|---|---|
@@ -46,7 +46,7 @@ Showing the amounts is not enough for partial payments: reconciliation would als
 
 ## Limits
 
-- One ERP, one importer and one configuration. This says nothing about Odoo Enterprise, which has its own importer, or about other products.
+- One importer and one configuration; the [Tryton experiment](../tryton-camt053/README.md) repeats the test on a second ERP. This says nothing about Odoo Enterprise, which has its own importer, or about other products.
 - The statements were written for this test. It does not show that banks deliver these fields. In SEPA, repeated structured remittance needs the optional ERI service and an arrangement with the beneficiary's bank; see the [remittance trace](../../research/SEPA_Remittance_Trace.md).
 - It does not measure how often this happens or what it costs.
 - The 18-month age limit of the matching rules is disabled so that results do not depend on the current date.
