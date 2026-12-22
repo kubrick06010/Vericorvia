@@ -30,6 +30,20 @@ In the vocabulary of the [pilot roadmap](../../roadmap/Pilot.md), these occurren
 
 `account_statement_import_camt` reads `RmtInf/Ustrd` and `RmtInf/Strd/CdtrRefInf/Ref` only. It has no code for `RfrdDocInf` or `RfrdDocAmt`; the 16.0, 17.0 and 19.0 branches did not either when checked on 2026-12-23.
 
+The excess in finding 4 has a separate cause in `account_reconcile_oca`: after each matched invoice, the amount still available grows instead of shrinking, so the second invoice is not capped. A rule without payment tolerance and with automatic reconciliation applies the excess without any user validation.
+
+## Effect of correcting both causes
+
+The experiment was repeated on 2026-12-23 with local corrections that had not been submitted upstream. These runs are not part of `results/`.
+
+| Scenario | Published modules | Corrected modules |
+|---|---|---|
+| `aggregate-referred-document` | Not matched | Matched automatically and correctly |
+| `partial-referred-document` | Numbers and amounts lost; no proposal | Numbers and amounts shown in the notes; the proposal is still wrong |
+| `partial-unstructured` | Proposal applies 350.50 EUR of a 300.00 EUR payment | Proposal stays within 300.00 EUR, but the split is still wrong |
+
+Showing the amounts is not enough for partial payments: reconciliation would also have to use them.
+
 ## Limits
 
 - One ERP, one importer and one configuration. This says nothing about Odoo Enterprise, which has its own importer, or about other products.
