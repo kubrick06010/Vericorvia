@@ -67,7 +67,7 @@ Convenience samples may inform discovery but cannot support market-wide cost est
 | `reference_available` | boolean/unknown | Required identifier exists at source. |
 | `reference_preserved` | boolean/unknown | Identifier survives relevant boundaries. |
 | `relationship_typed` | boolean/unknown | Meaning/cardinality is machine-readable. |
-| `outcome` | controlled code | Auto-resolved, manually resolved, unresolved, error/write-off. |
+| `outcome` | controlled code | `auto_resolved`, `manually_resolved`, `unresolved`, `error_write_off` or `false_match`. |
 | `error_value` | currency amount | Financial exposure, not automatically treated as realised loss. |
 | `evidence_grade` | A–D | Direct system evidence through self-reported estimate. |
 
@@ -151,7 +151,7 @@ Source: [MBIE — Improving Government Payment Times and Uptake of eInvoicing](h
 
 ## Decision thresholds
 
-Before recommending an Vericorvia intervention, the study must show:
+Before recommending a Vericorvia intervention, the study must show:
 
 1. a reproducible relationship or exception cost after structured e-invoicing is already in place;
 2. concentration at identifiable cross-system boundaries;

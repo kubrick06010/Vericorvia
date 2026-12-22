@@ -50,7 +50,8 @@ Vericorvia would not replace ViDA, EN 16931, Peppol, ISO 20022, eIDAS/EUDI, paym
 - `roadmap/` — phase gates, pilot and rollout planning.
 - `pilot/` — participant brief, study protocol, privacy/data controls, decision rubric and blank data instruments.
 - `dissemination/` — publication sequence, official routing map and pilot/expert outreach templates.
-- `website/` — future public project site.
+- `website/` — source of the public project site.
+- `scripts/` and `tests/` — validators, pilot analyser, PDF renderers and their regression tests.
 
 ## Evidence policy
 
@@ -64,6 +65,7 @@ Synthetic fixtures exercise simple settlement, aggregate payment, partial paymen
 python3 scripts/validate_fixtures.py
 python3 scripts/validate_pilot_templates.py
 python3 scripts/analyse_pilot.py examples/pilot_analysis --expect examples/pilot_analysis/expected.json
+python3 -m unittest discover -s tests
 ```
 
 The fixture envelope and terminology are non-normative research tools. Passing them does not imply Vericorvia conformance or market-wide interoperability.

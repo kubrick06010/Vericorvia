@@ -2,7 +2,7 @@
 
 These fixtures test whether relationships and balances survive a transformation. They contain no production, personal, bank or commercial data.
 
-They are **not** an Vericorvia schema proposal. The JSON envelope exists only to make research scenarios executable before the design gate is passed.
+They are **not** a Vericorvia schema proposal. The JSON envelope exists only to make research scenarios executable before the design gate is passed.
 
 ## Included scenarios
 
@@ -20,7 +20,7 @@ They are **not** an Vericorvia schema proposal. The JSON envelope exists only to
 python3 scripts/validate_fixtures.py
 ```
 
-The validator checks fixture structure, unique identifiers, relationship endpoints, allowed research relationship types, allocation totals, expected open amounts and expected pass/fail outcomes.
+The validator checks fixture structure, unique identifiers, relationship endpoints, allowed research relationship types and the record types they may link, allocation limits, expected open amounts and expected pass/fail outcomes.
 
 ## Transformation experiment
 

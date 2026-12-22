@@ -15,7 +15,7 @@ REQUIRED = {
     "boundary_observations.csv": {"study_case_id", "boundary_id", "sequence", "relationship_type", "occurrence_id", "classification", "evidence_grade", "local_evidence_reference", "timestamp_utc"},
     "cost_events.csv": {"study_case_id", "event_id", "case_type", "manual_touches", "active_minutes", "elapsed_hours", "outcome", "evidence_grade"},
     "incidents_deviations.csv": {"record_id", "record_type", "study_case_id", "detected_at_utc", "severity", "protocol_version", "stop_triggered", "resolution"},
-    "aggregate_results.csv": {"cohort", "scenario_code", "implementation_family_count", "case_count", "occurrence_count", "preserved_count", "false_match_count", "evidence_grade", "small_cell_suppressed"},
+    "aggregate_results.csv": {"cohort", "scenario_code", "implementation_family_count", "case_count", "occurrence_count", "preserved_count", "transported_only_count", "flattened_count", "truncated_count", "reinterpreted_count", "conditional_count", "unsupported_count", "unknown_count", "false_match_count", "evidence_grade", "small_cell_suppressed"},
 }
 
 PROHIBITED = {"name", "email", "phone", "address", "account_number", "iban", "bic", "invoice_number", "payment_reference", "free_text", "raw_payload"}

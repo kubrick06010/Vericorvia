@@ -1,10 +1,17 @@
 {
-  "analysis_version": "pilot-analysis-0.1",
+  "analysis_version": "pilot-analysis-0.2",
   "boundary_observation_count": 4,
   "case_count": 3,
+  "cases_not_analysed": {
+    "excluded": 0,
+    "in_progress": 0,
+    "planned": 0
+  },
   "cost_event_count": 4,
+  "false_matches_not_analysed": 0,
   "groups": [
     {
+      "analysis_set": "confirmatory",
       "case_count": 1,
       "conditional_count": 0,
       "cost_event_count": 1,
@@ -24,6 +31,7 @@
       "unsupported_count": 0
     },
     {
+      "analysis_set": "confirmatory",
       "case_count": 1,
       "conditional_count": 0,
       "cost_event_count": 1,
@@ -43,6 +51,7 @@
       "unsupported_count": 0
     },
     {
+      "analysis_set": "confirmatory",
       "case_count": 1,
       "conditional_count": 0,
       "cost_event_count": 2,
@@ -63,7 +72,8 @@
     }
   ],
   "limitations": [
-    "Groups are separated by scenario and evidence grade.",
+    "Groups are separated by analysis set, scenario and evidence grade.",
+    "Only cases with status complete are analysed; other cases are counted separately.",
     "Nearest-rank p90 is descriptive and should not be interpreted for small samples.",
     "The output does not infer H0-H3; apply the pre-registered rubric with normative evidence."
   ]

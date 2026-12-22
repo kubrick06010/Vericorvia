@@ -21,3 +21,5 @@ jobs:
         run: python3 scripts/validate_pilot_templates.py
       - name: Verify synthetic pilot analysis
         run: python3 scripts/analyse_pilot.py examples/pilot_analysis --expect examples/pilot_analysis/expected.json
+      - name: Run script regression tests
+        run: python3 -m unittest discover -s tests

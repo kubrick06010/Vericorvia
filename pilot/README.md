@@ -29,3 +29,13 @@ Only synthetic fixtures may be placed in this public repository. Real payloads, 
 8. Publish methodology, aggregated results, limitations and negative findings.
 
 Passing a synthetic dry run does not authorise production testing.
+
+## Controlled values used by the analyser
+
+`scripts/analyse_pilot.py` rejects any other value:
+
+- `confirmatory_or_exploratory`: `confirmatory` or `exploratory`; the two sets are never pooled.
+- `status`: `planned`, `in_progress`, `complete` or `excluded`. Only `complete` cases are analysed, and `excluded` requires an `exclusion_reason`. False matches in other cases are still reported, as `false_matches_not_analysed`.
+- `expected_occurrences`: the number of distinct `occurrence_id` values expected in the case. Record a lost occurrence explicitly, for example as `unsupported` or `unknown`; do not omit it.
+- `classification`: `preserved` requires `true` for source presence, actual transport, structure, semantics, endpoint availability and operational use.
+- `outcome`: `auto_resolved`, `manually_resolved`, `unresolved`, `error_write_off` or `false_match`.

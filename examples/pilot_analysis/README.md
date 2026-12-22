@@ -8,4 +8,4 @@ Run:
 python3 scripts/analyse_pilot.py examples/pilot_analysis --expect examples/pilot_analysis/expected.json
 ```
 
-The expected result demonstrates that scenario and evidence grade remain separate and that two occurrences in one case are counted independently.
+The expected result demonstrates that analysis set (confirmatory or exploratory), scenario and evidence grade remain separate and that two occurrences in one case are counted independently.
