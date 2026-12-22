@@ -4,6 +4,12 @@ All notable changes to Vericorvia will be recorded here.
 
 ## Unreleased
 
+- Corrected the FIDA status: a provisional agreement and COREPER confirmation had been attributed to FIDA, but the cited Council document records them for the retail investment files. Recorded the Commission's November 2026 intention to withdraw the FIDA proposal.
+- Recorded SCT Rulebook v1.2, effective 2026-09-30, which changes only the address element.
+- Pilot analyser 0.2: analyses only complete cases, separates confirmatory from exploratory cases, and rejects uncontrolled outcomes, missing occurrences and contradictory `preserved` classifications.
+- Fixture validator: rejects non-finite amounts, over-allocation, self-references and implausible record pairings, and no longer crashes on malformed input.
+- Added `transported_only_count` to the aggregate results template and regression tests for the scripts, run in CI.
+- Fixed text damaged by the project rename, pre-launch wording, a dead source link and unprintable diagram characters in the white paper PDF.
 - Selected `kubrick06010` as repository owner, private initial visibility and a GitHub no-reply identity for publication.
 - Published the private repository, confirmed `main` as default and verified the initial GitHub Actions workflow successfully.
 - Changed the repository to public visibility after a tracked-content review; enabled private vulnerability reporting, secret scanning, push protection and Dependabot security updates.

@@ -2,11 +2,11 @@
 
 **Status:** not ready for framework design
 
-**Date:** 2026-07-12
+**Date:** 2026-07-12; FIDA status revised 2026-12-23
 
 | Decision requirement | Evidence available | Status | Missing proof |
 |---|---|---|---|
-| Current standards/law mapped | ViDA, EN 16931, Peppol, ISO 20022/SEPA, EUDI and FIDA legislative status | Partial | FIDA final act, EN 16931:2026 normative detail, national CIUS coverage. |
+| Current standards/law mapped | ViDA, EN 16931, Peppol, ISO 20022/SEPA, EUDI and FIDA legislative status | Partial | FIDA withdrawal outcome, EN 16931:2026 normative detail, national CIUS coverage. |
 | Reference/cardinality matrix | Initial mapping plus executable synthetic allocation/cardinality fixtures | Partial | Full field-level 2026 mapping and validation through real transformations. |
 | Scheme transport traced | Ordinary SCT and ERI rulebook trace | Strong normative evidence | Actual bank-channel and endpoint behavior. |
 | ERP behavior sampled | Official SAP, Dynamics and Oracle documentation | Desk evidence only | Raw payload → transformation → staging → clearing → export tests. |

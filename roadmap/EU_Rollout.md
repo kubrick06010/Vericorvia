@@ -10,7 +10,7 @@ This roadmap applies only if the research and pilot gates demonstrate a material
 |---|---|
 | H0: no material gap | Publish evidence, improve awareness where useful and close the framework track. |
 | H2: implementation gap | Publish profiles, mappings, procurement guidance and conformance tooling through existing owners. |
-| H3: limited coverage gap | Propose narrowly scoped extensions through EN 16931, Peppol, EPC/ISO, FIDA or EUDI governance. |
+| H3: limited coverage gap | Propose narrowly scoped extensions through EN 16931, Peppol, EPC/ISO or EUDI governance. |
 | H1: structural gap | Develop a limited Vericorvia candidate only after documenting why narrower mechanisms fail. |
 
 ## Stage 0 - Institutional routing
@@ -32,7 +32,7 @@ This roadmap applies only if the research and pilot gates demonstrate a material
 - Publish open schemas/mappings and test suites.
 - Implement with at least two independent producers and consumers.
 - Maintain mappings to current EN 16931, Peppol and ISO/EPC versions.
-- Reuse FIDA/EUDI interfaces and trust where applicable.
+- Reuse EUDI and any enacted open-finance interfaces and trust where applicable.
 
 **Gate:** independent interoperability, security/privacy review and migration strategy.
 
@@ -53,7 +53,7 @@ This roadmap applies only if the research and pilot gates demonstrate a material
 Only after Stage 2:
 
 - consider inclusion in EU implementation guidance or procurement criteria;
-- coordinate version calendars with ViDA, EN 16931, Peppol, EPC/ISO and FIDA;
+- coordinate version calendars with ViDA, EN 16931, Peppol and EPC/ISO, and track any open-finance successor to FIDA;
 - establish neutral long-term governance and appeals;
 - define certification only if open test evidence is insufficient;
 - complete impact, SME, fundamental-rights and environmental assessments.

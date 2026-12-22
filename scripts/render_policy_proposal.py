@@ -84,7 +84,7 @@ class PolicyDoc(BaseDocTemplate):
         canvas.line(22 * mm, 14 * mm, width - 22 * mm, 14 * mm)
         canvas.setFillColor(MUTED)
         canvas.setFont("Helvetica", 8)
-        canvas.drawString(22 * mm, 9 * mm, "Version 0.1.0-policy-research | 15 July 2026")
+        canvas.drawString(22 * mm, 9 * mm, "Version 0.1.0-policy-research | 23 December 2026")
         canvas.drawRightString(width - 22 * mm, 9 * mm, f"Page {doc.page}")
         canvas.restoreState()
 

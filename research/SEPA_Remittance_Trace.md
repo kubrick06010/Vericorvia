@@ -4,6 +4,8 @@
 
 **Baseline:** EPC 2025 SEPA Credit Transfer Rulebook v1.1, effective 2025-10-05
 
+**Version check, 2026-12-23:** [v1.2](https://www.europeanpaymentscouncil.eu/document-library/rulebooks/2025-sepa-credit-transfer-rulebook-version-12) has applied since 2026-09-30. It states that its only change is to the address message element, so the remittance findings below are unaffected.
+
 ## Question
 
 Can an invoice reference or allocation supplied by a payer survive a SEPA Credit Transfer and become usable by the beneficiary's accounting or ERP system?

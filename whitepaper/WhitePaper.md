@@ -3,12 +3,12 @@
 ## Research White Paper
 
 **Version:** 0.1.0-research  
-**Date:** 2026-07-12  
+**Date:** 2026-07-12; FIDA and SCT status revised 2026-12-23  
 **Maturity:** research draft — not a specification or policy position
 
 ## Abstract
 
-European commerce already relies on mature but independently governed systems for orders, electronic invoices, VAT reporting, payments, identity and accounting. EN 16931 defines invoice semantics; Peppol supplies document profiles and delivery; ViDA is making structured e-invoicing and transaction-level VAT reporting central to EU policy; ISO 20022 and SEPA carry payment and remittance data; banks return account information; ERP systems post and reconcile it; eIDAS/EUDI provides identity and trust capabilities; and FIDA is progressing toward governed access to wider financial data.
+European commerce already relies on mature but independently governed systems for orders, electronic invoices, VAT reporting, payments, identity and accounting. EN 16931 defines invoice semantics; Peppol supplies document profiles and delivery; ViDA is making structured e-invoicing and transaction-level VAT reporting central to EU policy; ISO 20022 and SEPA carry payment and remittance data; banks return account information; ERP systems post and reconcile it; eIDAS/EUDI provides identity and trust capabilities; and FIDA, which was proposed to govern access to wider financial data, is now listed by the Commission for intended withdrawal.
 
 Vericorvia investigates a narrower question: whether the relationships among those records remain structured, portable and verifiable when they cross organisational and technical boundaries. The hypothesis is not that Europe lacks invoice or payment identifiers. Current evidence contradicts that broad claim. The remaining candidate gap concerns cardinality, propagation, endpoint exposure, exception state, provenance and portability—particularly for aggregated or partial payments, deductions, credits, refunds and consumer evidence.
 
@@ -171,7 +171,7 @@ flowchart LR
     G --> H["Accounting and audit evidence"]
     I["eIDAS / EUDI<br/>identity and trust"] -. supports .-> A
     I -. supports .-> B
-    J["FIDA / Open Finance<br/>customer-directed data access"] -. potential access .-> F
+    J["Open Finance (FIDA proposal)<br/>not enacted"] -. potential access .-> F
 ```
 
 No single component is responsible for every arrow. That is a governance fact, not necessarily a defect.
@@ -196,7 +196,7 @@ ViDA's tax control, cross-matching and compliance purposes do not imply a shared
 
 ## 4.5 ISO 20022 and SEPA
 
-ISO 20022 payment and cash-management messages contain structured remittance and transaction references. The 2025 SCT Rulebook v1.1 protects remittance through scheme transport and beneficiary delivery.
+ISO 20022 payment and cash-management messages contain structured remittance and transaction references. The 2025 SCT Rulebook protects remittance through scheme transport and beneficiary delivery. The analysis used v1.1; v1.2, effective 30 September 2026, changes only the address element.
 
 Ordinary unstructured remittance is limited. The ISO 11649 structured creditor reference is suited to a single-invoice case. The ERI option can carry extensive repeated structured remittance but depends on PSP participation and customer arrangements. Without the required arrangement, only unstructured content may reach the beneficiary. Some extended party information can be omitted from non-ISO-20022-XML customer interfaces.
 
@@ -212,9 +212,9 @@ EUDI provides identity, attribute, signature, seal and trust capabilities throug
 
 ## 4.8 FIDA
 
-FIDA is moving toward permission dashboards, data-sharing schemes and standardised APIs for customer-directed financial-data access beyond payment-account access. As of this paper's date, a provisional agreement and COREPER confirmation are recorded, but Vericorvia has not verified a final enacted act.
+The 2023 FIDA proposal describes permission dashboards, data-sharing schemes and standardised APIs for customer-directed financial-data access beyond payment-account access. It is not enacted. On 4 November 2026 the Commission listed it among the proposals it intends to withdraw within six months (COM(2026) 710, Annex III, item 5); a formal withdrawal had not been verified on 23 December 2026.
 
-FIDA permission is not automatically GDPR consent or legal basis. Final FIDA interfaces should be reused where relevant rather than duplicated.
+FIDA permission, as proposed, is not automatically GDPR consent or legal basis. Vericorvia must not depend on FIDA interfaces. If a successor framework is enacted, its interfaces should be reused rather than duplicated.
 
 ---
 
@@ -308,7 +308,7 @@ Vericorvia should reuse legal-entity, participant, document and payment identifi
 
 # 8. API and exchange requirements
 
-No Vericorvia API is yet proposed. Any future interface must first show why existing Peppol delivery, FIDA/PSD interfaces, bank APIs, ISO messages or file exchange cannot carry the required information.
+No Vericorvia API is yet proposed. Any future interface must first show why existing Peppol delivery, payment-services interfaces, bank APIs, ISO messages or file exchange cannot carry the required information.
 
 If an interface becomes necessary, minimum properties include:
 
@@ -378,7 +378,7 @@ Vericorvia must not alter VAT obligations or create a parallel report. Compatibi
 
 # 12. Open Finance compatibility
 
-Vericorvia should use final FIDA or payment-services APIs when they expose relevant data. It should not operate a parallel permission dashboard or financial-data intermediary.
+Vericorvia should use payment-services APIs, or those of any enacted open-finance framework, when they expose relevant data. It should not operate a parallel permission dashboard or financial-data intermediary.
 
 Access must be purpose-specific. Permission and GDPR legal basis must be recorded separately. Derived transaction graphs can reveal sensitive behavior and must not be created merely because access to individual data points is permitted.
 
@@ -539,7 +539,7 @@ The decision must select the least expansive effective option:
 1. **Stop / H0:** publish findings that existing mechanisms suffice.
 2. **Implementation guidance / H2:** document configurations, mappings and adoption practices.
 3. **Conformance tooling / H2:** provide fixtures and loss detection across transformations.
-4. **Existing-standard profile or extension / H2–H3:** work through EN 16931, Peppol, EPC/ISO or FIDA governance.
+4. **Existing-standard profile or extension / H2–H3:** work through EN 16931, Peppol or EPC/ISO governance.
 5. **Limited Vericorvia relationship specification / H3:** define only missing typed relationships and events.
 6. **New framework / H1:** only if all narrower routes fail the validated requirements.
 

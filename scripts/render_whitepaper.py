@@ -51,7 +51,7 @@ WHITE = colors.white
 
 
 def ascii_safe(text: str) -> str:
-    for old, new in {"—": "-", "–": "-", "‑": "-", "“": '"', "”": '"', "’": "'", "…": "...", "×": "x", "→": "->"}.items():
+    for old, new in {"—": "-", "–": "-", "‑": "-", "“": '"', "”": '"', "’": "'", "…": "...", "×": "x", "→": "->", "│": "|", "└": "+", "┘": "+", "─": "-"}.items():
         text = text.replace(old, new)
     return text
 
@@ -98,7 +98,7 @@ class WhitePaperDoc(BaseDocTemplate):
         canvas.line(20 * mm, 13 * mm, width - 20 * mm, 13 * mm)
         canvas.setFillColor(MUTED)
         canvas.setFont("Helvetica", 7.8)
-        canvas.drawString(20 * mm, 8 * mm, "Version 0.1.0-research | 15 July 2026 | Non-normative")
+        canvas.drawString(20 * mm, 8 * mm, "Version 0.1.0-research | 23 December 2026 | Non-normative")
         canvas.drawRightString(width - 20 * mm, 8 * mm, f"Page {doc.page}")
         canvas.restoreState()
 

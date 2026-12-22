@@ -26,7 +26,7 @@
 | EN 16931 compatibility | Standards mapping and invoice-reference analysis | Partial | Licensed/current normative detail and CIUS/extension tests |
 | Peppol compatibility | Transport/profile landscape and compatibility chapter | Partial | Access-point transformations and production-profile tests |
 | ISO 20022/SEPA compatibility | Rulebook trace, ERI boundary and synthetic cardinality cases | Strong normative; empirical partial | Originator-bank-beneficiary-channel evidence across products |
-| Open Finance/FIDA compatibility | Legislative tracker and minimal-access principles | Partial | Final act/status, API implementation and purpose/controller analysis |
+| Open Finance/FIDA compatibility | Legislative tracker and minimal-access principles; Commission intention to withdraw the proposal recorded 2026-12-23 | Partial | Formal withdrawal decision or other outcome; no FIDA interface can currently be assumed |
 | eIDAS/EUDI compatibility | Identity/trust role separated from transaction content | Conceptual | Real wallet/attribute use case only if justified by pilot requirements |
 | Bank compatibility | Official documentation sample and banking case | Desk evidence | Raw-to-endpoint and bank-to-ERP observations |
 | ERP compatibility | SAP/Dynamics/Oracle documentation sample and mapping boundaries | Desk evidence | Versioned transformations, clearing and export tests |
@@ -36,7 +36,7 @@
 | Security | Prohibited defaults, incident stops and repository policy | Partial | Flow-specific assessment and implementation testing |
 | Governance | Research governance, maturity labels and future normative gate | Proved for research | A normative governance home only if the design gate opens |
 | Technical white paper | 20-chapter source plus 11 versioned evidence/pilot annexes; reproducible 56-page A4 research PDF with all pages populated and visually sampled | Proved as non-normative research edition | Add empirical results after pilots and obtain technical peer review before any final/normative edition |
-| Policy proposal | `proposal/Proposal_to_European_Commission.md`: 3,060 words; reproducible, visually reviewed 15-page A4 PDF | Proved as institutional draft | External policy/legal review and stable public release URL |
+| Policy proposal | `proposal/Proposal_to_European_Commission.md`: 3,109 words; reproducible, visually reviewed 15-page A4 PDF | Proved as institutional draft | External policy/legal review and stable public release URL |
 | Executive summary | Markdown source plus visually reviewed two-page PDF | Proved | Replace local paths with stable public release URLs |
 | Parliament petition | Eligibility-gated draft and official-channel rules | Proved as template | Eligible petitioner, direct effect, personal submission and final-language review |
 | MVP roadmap, pilot and EU rollout | Gated roadmap documents with stop, rollback and sunset criteria | Proved as plans | Execute rather than infer completion from plans |
@@ -52,6 +52,7 @@
 python3 scripts/validate_fixtures.py
 python3 scripts/validate_pilot_templates.py
 python3 scripts/analyse_pilot.py examples/pilot_analysis --expect examples/pilot_analysis/expected.json
+python3 -m unittest discover -s tests
 ```
 
 These commands prove only the stated fixture and instrument invariants. They do not prove EU-wide interoperability, product conformance, legal compliance or a material market gap.

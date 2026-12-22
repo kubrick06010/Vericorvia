@@ -2,15 +2,19 @@
 
 **Status:** legislative-tracking research note
 
-**As of:** 2026-07-12
+**As of:** 2026-12-23
 
 ## Current legal status
 
-FIDA is **not yet treated by Vericorvia as an enacted and applicable regulation**.
+FIDA is **not an enacted regulation, and the Commission has announced that it intends to withdraw the proposal**.
 
-The authoritative procedure is 2023/0205(COD). The Commission proposed the Regulation in June 2023; the Council agreed its negotiating mandate in December 2024; Council material records a provisional agreement with the European Parliament on 18 December 2025 and COREPER confirmation on 5 June 2026. Final formal adoption, Official Journal publication, definitive numbering, text and application dates must still be verified before Vericorvia relies on obligations.
+The authoritative procedure is 2023/0205(COD). The Commission proposed the Regulation in June 2023; the Council agreed its negotiating mandate on 4 December 2024. The Council's June 2026 state-of-play note records no later step for this file.
 
-Any architecture based solely on COM(2023) 360 would risk encoding provisions changed during trilogue.
+On 4 November 2026 the Commission adopted its 2027 work programme, COM(2026) 710. Annex III, item 5, lists COM(2023) 360 among the pending proposals it intends to withdraw within six months. The stated reason is that no trilogues have taken place since June 2025 and that the file is unlikely to secure support in the Council within a reasonable timeframe. This is an announced intention: no formal withdrawal decision had been verified on the date of this note.
+
+Any architecture that depends on COM(2023) 360 would therefore rely on provisions that may never apply.
+
+> **Correction, 2026-12-23:** earlier versions of this note reported a provisional agreement on 18 December 2025 and COREPER confirmation on 5 June 2026. Those entries in Council document ST 9814/26 belong to the retail investment files, not to FIDA.
 
 ## Proposed function
 
@@ -29,7 +33,7 @@ The proposal covers individuals and businesses. “Permission” to access data 
 
 | Vericorvia need | Potential FIDA contribution | Boundary |
 |---|---|---|
-| Customer-directed access to financial records | Permission dashboards and standardised APIs may provide a governed access channel | Final data scope and technical standards are not yet fixed for Vericorvia use. |
+| Customer-directed access to financial records | If enacted, permission dashboards and standardised APIs could provide a governed access channel | The proposal is listed for withdrawal; no such channel can be assumed. |
 | Bank/financial-provider portability | Scheme-based sharing may reduce provider lock-in | FIDA does not inherently define order, invoice or fulfilment semantics. |
 | Consumer and SME access | Proposal explicitly addresses both | Access to data does not prove linkage to merchant documents or accounting entries. |
 | Identity and authorisation | Regulated roles and permission management | Authentication, legal basis and purpose limitation remain separate controls. |
@@ -58,15 +62,20 @@ Vericorvia must therefore avoid language such as “the user consented, so the c
 
 ## Vericorvia compatibility rule
 
-If final FIDA schemes expose data needed for traceability, Vericorvia should define mappings and conformance tests against those APIs. It should not:
+If FIDA or a successor framework is enacted and exposes data needed for traceability, Vericorvia should define mappings and conformance tests against those APIs. It should not:
 
 - establish a parallel permission dashboard;
-- copy financial data into an Vericorvia repository;
+- copy financial data into a Vericorvia repository;
 - create a new category of unregulated financial-data intermediary;
 - infer purchase content from payment behavior without a specific purpose and lawful basis;
 - make FIDA access mandatory for the simple B2B invoice/payment case.
 
 ## Tracking checklist
+
+- [ ] Formal withdrawal decision, or a decision to keep the proposal, expected by about May 2027.
+- [ ] Any successor open-finance proposal.
+
+Only if the file proceeds:
 
 - [ ] Final Parliament and Council adoption.
 - [ ] Official Journal publication and ELI/CELEX identifier.
@@ -84,6 +93,7 @@ If final FIDA schemes expose data needed for traceability, Vericorvia should def
 - [EUR-Lex — COM(2023) 360 proposal](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2023%3A0360%3AFIN)
 - [EUR-Lex — procedure 2023/0205(COD), ongoing](https://eur-lex.europa.eu/legal-content/EN/HIS/?uri=consil%3AST_6958_2025_INIT)
 - [Council — December 2024 negotiating mandate](https://www.consilium.europa.eu/en/press/press-releases/2024/12/04/capital-markets-union-council-agrees-to-make-consumers-financial-data-more-accessible/)
-- [Council — June 2026 progress record](https://data.consilium.europa.eu/doc/document/ST-9814-2026-INIT/en/pdf)
+- [Council — ST 9814/26, June 2026 state of play, item 4](https://data.consilium.europa.eu/doc/document/ST-9814-2026-INIT/en/pdf)
+- [European Commission — 2027 work programme and annexes, COM(2026) 710, Annex III, item 5](https://commission.europa.eu/publications/2027-commission-work-programme-and-annexes_en)
 - [EDPB — Statement 2/2024](https://www.edpb.europa.eu/system/files/2024-05/edpb_statement_20230523_financialdatapaymentpackage_en.pdf)
 - [EDPS — Opinion 38/2023](https://www.edps.europa.eu/data-protection/our-work/publications/opinions/2023-08-22-edps-opinion-382023-regulation-framework-financial-data-access_en)

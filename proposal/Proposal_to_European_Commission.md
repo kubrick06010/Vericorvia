@@ -4,7 +4,7 @@
 
 **Project:** Vericorvia — European Commercial–Financial Traceability Initiative
 **Version:** 0.1.0-policy-research  
-**Date:** 2026-07-12  
+**Date:** 2026-07-12; FIDA status revised 2026-12-23  
 **Status:** consultation draft — not an institutional submission
 
 ## Purpose of this document
@@ -135,7 +135,7 @@ The unresolved question is whether the complete structure and meaning of the inf
 
 ## 2.6 eIDAS/EUDI and Open Finance
 
-The European Digital Identity framework provides identity and trust capabilities. FIDA is progressing toward customer-directed financial-data access through governed schemes and interfaces. Both can support aspects of traceability but neither should be treated as a general repository of commercial transactions.
+The European Digital Identity framework provides identity and trust capabilities. It can support aspects of traceability but should not be treated as a general repository of commercial transactions. The proposed FIDA regulation would have added customer-directed access to financial data, but the Commission announced in November 2026 that it intends to withdraw it. This proposal therefore does not depend on FIDA.
 
 ---
 
@@ -266,7 +266,7 @@ Data collected for tax, payment or warranty purposes could be reused for unrelat
 
 ## 6.7 Premature legislation
 
-A legal mandate could freeze a solution before ViDA, EN 16931:2026 and FIDA implementation mature.
+A legal mandate could freeze a solution before ViDA and EN 16931:2026 implementation mature and the future of EU open-finance rules is settled.
 
 **Safeguard:** begin with a research and pilot mandate, not a technical mandate.
 
@@ -300,7 +300,7 @@ The programme should evaluate whether structured references remain intact throug
 
 ## Recommendation 4 — Reuse existing governance
 
-Where a gap belongs within EN 16931, Peppol, ISO 20022, EPC scheme rules, FIDA or EUDI, the result should be submitted through that organisation's change process. A separate Vericorvia specification should be a last resort.
+Where a gap belongs within EN 16931, Peppol, ISO 20022, EPC scheme rules or EUDI, the result should be submitted through that organisation's change process. A separate Vericorvia specification should be a last resort.
 
 ## Recommendation 5 — Adopt privacy-preserving architecture principles
 
@@ -361,7 +361,7 @@ Conformance and identifiers should not depend on a single commercial operator. R
 **Duration:** 3–6 months
 
 - complete versioned field and process mappings;
-- track EN 16931:2026, ViDA and FIDA implementation;
+- track EN 16931:2026 and ViDA implementation, and the outcome of the FIDA proposal;
 - select countries, banks, ERP/accounting products and participant groups;
 - approve privacy, security and cost-measurement protocols.
 
@@ -452,6 +452,7 @@ A research-first programme would protect public resources, avoid duplication and
 - [European Payments Council — 2025 SCT Rulebook v1.1](https://www.europeanpaymentscouncil.eu/document-library/rulebooks/2025-sepa-credit-transfer-rulebook-version-11)
 - [European Commission — EUDI Regulation](https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation)
 - [EUR-Lex — FIDA proposal](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2023%3A0360%3AFIN)
+- [European Commission — 2027 work programme and annexes, COM(2026) 710](https://commission.europa.eu/publications/2027-commission-work-programme-and-annexes_en)
 - [EDPB — Statement 2/2024](https://www.edpb.europa.eu/system/files/2024-05/edpb_statement_20230523_financialdatapaymentpackage_en.pdf)
 
 Detailed propositions, confidence grades and contrary evidence are maintained in `research/Evidence_Matrix.md`.

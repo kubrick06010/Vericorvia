@@ -1,7 +1,7 @@
 # Standards and Regulatory Landscape
 
 **Status:** versioned baseline  
-**As of:** 2026-07-12
+**As of:** 2026-07-12; SEPA SCT and FIDA rows rechecked 2026-12-23
 
 | Component | Authority / owner | Baseline used | Primary concern | Relationship to Vericorvia research |
 |---|---|---|---|---|
@@ -11,10 +11,10 @@
 | Peppol procurement BIS | OpenPeppol | Upgrade-3 profiles currently published | Ordering, fulfilment and responses | Tests commercial process continuity before and after invoice exchange. |
 | Peppol Invoice Response | OpenPeppol | BIS Invoice Response 3.2 page / current published transaction rules | Buyer-to-seller invoice status | Provides informative statuses, with explicit process boundaries. |
 | ISO 20022 | ISO 20022 Registration Authority | Current message definitions plus scheme usage | Payment and cash-management message semantics | Tests remittance, end-to-end identifiers, returns and bank reporting. |
-| SEPA SCT | European Payments Council | 2025 SCT Rulebook v1.1, effective 2025-10-05 | Euro credit-transfer scheme | Determines which ISO data crosses the scheme and under what obligations. |
+| SEPA SCT | European Payments Council | 2025 SCT Rulebook v1.2, effective 2026-09-30; analysis performed on v1.1, which v1.2 changes only in the address element | Euro credit-transfer scheme | Determines which ISO data crosses the scheme and under what obligations. |
 | Verification of Payee | EPC / EU Instant Payments Regulation context | EPC VOP rulebook in force from 2025-10-05 | Payee-name/account verification | Security control; does not establish invoice or commercial entitlement. |
 | eIDAS/EUDI | European Union | Regulation (EU) 2024/1183 and implementing acts | Identity, attributes and trust services | Candidate trust layer, not a commercial event model. |
-| FIDA / Open Finance | European Union legislative process | Provisional political agreement recorded; COREPER confirmation 2026-06-05; final act not yet verified | Access to financial data | Candidate data-access channel; do not treat the Commission proposal as final law. |
+| FIDA / Open Finance | European Union legislative process | Commission proposal only; listed on 2026-11-04 for intended withdrawal within six months (COM(2026) 710, Annex III, item 5) | Access to financial data | Not an available data-access channel; track formal withdrawal or a successor. |
 
 ## Version-control rule
 

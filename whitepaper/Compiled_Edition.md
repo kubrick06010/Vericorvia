@@ -2,7 +2,7 @@
 
 **Edition:** 0.1.0-research
 
-**Compilation date:** 2026-07-15
+**Compilation date:** 2026-12-23
 
 **Status:** evidence dossier; non-normative and not a conformance specification
 
