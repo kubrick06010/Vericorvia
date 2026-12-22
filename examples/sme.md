@@ -1,6 +1,6 @@
 # SME Use Case: One Payment Settles Multiple Invoices
 
-**Status:** research scenario, not an Vericorvia design
+**Status:** research scenario, not a Vericorvia design
 
 ## Purpose
 

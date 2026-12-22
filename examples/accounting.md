@@ -1,6 +1,6 @@
 # Accounting Use Case: Partial Payment, Deduction and Residual Item
 
-**Status:** research scenario, not an Vericorvia design
+**Status:** research scenario, not a Vericorvia design
 
 ## Purpose
 

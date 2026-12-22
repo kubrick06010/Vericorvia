@@ -103,7 +103,7 @@ Primary sources:
 
 - [Brazil SPED portal](https://www.gov.br/sped/pt-br)
 - [NF-e official portal — technical documents](https://www.nfe.fazenda.gov.br/PORTal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=)
-- [National NFS-e FAQ](https://www.gov.br/nfse/pt-br/biblioteca/copy_of_perguntas-frequentes/copy_of_faq-nfs-e)
+- [National NFS-e FAQ](https://www.gov.br/nfse/pt-br/perguntas-frequentes)
 - [National NFS-e technical documentation](https://www.gov.br/nfse/pt-br/nfs-e-via/documentacao-tecnica)
 
 ## United States

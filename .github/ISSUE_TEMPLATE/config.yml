@@ -2,4 +2,4 @@ blank_issues_enabled: false
 contact_links:
   - name: Security reports
     url: https://github.com/kubrick06010/Vericorvia/security/advisories/new
-    about: Placeholder to replace with the final repository URL before public launch.
+    about: Report privately when public disclosure could create a concrete risk. Use synthetic data only.

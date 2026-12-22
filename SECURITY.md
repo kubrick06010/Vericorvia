@@ -6,7 +6,7 @@ Vericorvia is currently a research and specification project, not a production s
 
 For risks in published examples or proposed architecture, open an issue only when disclosure is safe. Describe the affected document, threat, preconditions and likely impact, using synthetic data.
 
-If public disclosure could create a concrete risk, contact the maintainers privately through the security-reporting mechanism configured on the future hosting platform. A private contact channel must be configured before any executable service or pilot handles non-synthetic data.
+If public disclosure could create a concrete risk, contact the maintainers through [GitHub private vulnerability reporting](https://github.com/kubrick06010/Vericorvia/security/advisories/new). This repository does not accept non-synthetic data; any pilot that handles it needs its own approved incident route.
 
 ## Scope
 

@@ -1,6 +1,6 @@
 # Audit Use Case: Reconstructing Procure-to-Pay Evidence
 
-**Status:** research scenario, not an Vericorvia design
+**Status:** research scenario, not a Vericorvia design
 
 ## Purpose
 

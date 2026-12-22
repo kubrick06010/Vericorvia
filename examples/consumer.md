@@ -1,6 +1,6 @@
 # Consumer Use Case: Purchase Evidence and Refund
 
-**Status:** research scenario, not an Vericorvia design
+**Status:** research scenario, not a Vericorvia design
 
 ## Purpose
 
