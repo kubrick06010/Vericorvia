@@ -1,0 +1,257 @@
+{
+    "bgerp_commit": "e4e8f90f8958864ed2c75ac2c180395e73c4d25f",
+    "observations": [
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.02",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 100,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.02",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 100,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.02",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 400,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.02",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 400,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.02",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 400,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.02",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 300,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.02",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 300,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.08",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 100,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.08",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 100,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.08",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 400,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.08",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 400,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.08",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 400,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.08",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 300,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.08",
+            "rows": [
+                {
+                    "serviceId": "ISO20022 Import",
+                    "ownAccountId": 1,
+                    "valior": "2026-02-01",
+                    "amount": 300,
+                    "type": "incoming",
+                    "contragentIban": "DE89370400440532013000",
+                    "contragentName": "Synthetic Customer GmbH",
+                    "reason": "INV/2026/00002 INV/2026/00003 INV/2026/00004"
+                }
+            ],
+            "warnings": [],
+            "errors": []
+        }
+    ]
+}

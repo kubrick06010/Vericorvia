@@ -42,6 +42,19 @@ def classify(source: str, found: str) -> str:
     return "preserved"
 
 
+def survival(scenario: dict, line: dict) -> dict[str, dict[str, int]]:
+    """Count how each invoice number and amount came through the import."""
+    expected = scenario["allocations"]
+    number_source, amount_source = SOURCE[scenario["remittance"]]
+    amounts: Counter = Counter()
+    for amount in expected.values():
+        # With a single invoice, the line amount is the allocated amount.
+        found = "own_field" if len(expected) == 1 and amount == line["amount"] else location(amount, line)
+        amounts[classify(amount_source, found)] += 1
+    numbers = Counter(classify(number_source, location(number, line)) for number in expected)
+    return {"numbers": dict(numbers), "amounts": dict(amounts)}
+
+
 def outcome(actual: list[dict], expected: dict[str, str]) -> str:
     if not actual:
         return "none"
@@ -85,20 +98,12 @@ def evaluate(config: dict, observed: dict) -> list[dict]:
         if len(run["lines"]) != 1:
             raise ValueError(f"{run['scenario']}: expected one statement line, got {len(run['lines'])}")
         line = run["lines"][0]
-        number_source, amount_source = SOURCE[scenario["remittance"]]
-        numbers = Counter(classify(number_source, location(number, line)) for number in expected)
-        values: Counter = Counter()
-        for amount in expected.values():
-            # With a single invoice, the line amount is the allocated amount.
-            found = "own_field" if len(expected) == 1 and amount == line["amount"] else location(amount, line)
-            values[classify(amount_source, found)] += 1
         automatic = outcome(run["automatic"], expected)
         results.append({
             "scenario": run["scenario"],
             "message": run["message"],
             "rules": run["rules"],
-            "numbers": dict(numbers),
-            "amounts": dict(values),
+            **survival(scenario, line),
             "automatic": automatic,
             "accepted": outcome(run["after_accepting_proposal"], expected) if run["proposal_offered"] else "no_proposal",
             "envelope_valid": not validate(envelope(scenario, config, run["automatic"]), run["scenario"]),

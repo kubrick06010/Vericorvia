@@ -42,7 +42,7 @@ Full table: [results/summary.md](results/summary.md). Both message versions beha
 | Allocates more than was paid | Yes, if the proposal is accepted | No |
 | Original file kept | Yes | Yes |
 
-Two independent implementations lose the same relationship at the same boundary, although the message standard can represent it. This supports H2, an implementation gap, over a missing standard. Two products are not a survey.
+Two independent implementations lose the same relationship at the same boundary, although the message standard can represent it. This supports H2, an implementation gap, over a missing standard. The [overview](../README.md) compares more products.
 
 ## Cause
 

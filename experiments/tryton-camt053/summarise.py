@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import json
 import sys
-from collections import Counter
 from decimal import Decimal
 from pathlib import Path
 
@@ -13,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 SHARED = HERE.parent / "odoo-camt053"
 sys.path.insert(0, str(SHARED))
 
-from evaluate import SOURCE, classify, location, outcome, text  # noqa: E402
+from evaluate import outcome, survival, text  # noqa: E402
 
 RULES = {
     "none": "No rules",
@@ -48,18 +47,11 @@ def evaluate(config: dict, observed: dict) -> list[dict]:
         if len(run["lines"]) != 1:
             raise ValueError(f"{run['scenario']}: expected one statement line, got {len(run['lines'])}")
         line = run["lines"][0]
-        number_source, amount_source = SOURCE[scenario["remittance"]]
-        amounts: Counter = Counter()
-        for amount in expected.values():
-            # With a single invoice, the line amount is the allocated amount.
-            found = "own_field" if len(expected) == 1 and amount == line["amount"] else location(amount, line)
-            amounts[classify(amount_source, found)] += 1
         results.append({
             "scenario": run["scenario"],
             "message": run["message"],
             "rules": run["rules"],
-            "numbers": dict(Counter(classify(number_source, location(number, line)) for number in expected)),
-            "amounts": dict(amounts),
+            **survival(scenario, line),
             "result": result(run, expected),
             "open_amounts_correct": run["open_amounts"] == open_amounts(config, expected),
         })
