@@ -1,0 +1,795 @@
+{
+    "odoo_version": "18.0-20261215",
+    "modules": {
+        "account_statement_import_camt": "18.0.1.0.1",
+        "account_statement_import_file": "18.0.1.0.3",
+        "account_reconcile_oca": "18.0.1.4.5",
+        "account_reconcile_model_oca": "18.0.1.3.1"
+    },
+    "observations": [
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "INV/2026/00002",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "/",
+                    "reference": "INV/2026/00002",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: INV/2026/00002\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nStructured Reference (RmtInf/Strd/CdtrRefInf/Ref): INV/2026/00002\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-100.00"
+                }
+            ]
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "/",
+                    "reference": "INV/2026/00002",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: INV/2026/00002\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nStructured Reference (RmtInf/Strd/CdtrRefInf/Ref): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-400.00"
+                }
+            ]
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "/",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-400.00"
+                }
+            ]
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": true,
+            "after_accepting_proposal": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                }
+            ],
+            "unallocated": [
+                {
+                    "account_type": "liability_payable",
+                    "balance": "50.50"
+                }
+            ]
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "/",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-300.00"
+                }
+            ]
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "INV/2026/00002",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "/",
+                    "reference": "INV/2026/00002",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: INV/2026/00002\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nStructured Reference (RmtInf/Strd/CdtrRefInf/Ref): INV/2026/00002\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-100.00"
+                }
+            ]
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "/",
+                    "reference": "INV/2026/00002",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: INV/2026/00002\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nStructured Reference (RmtInf/Strd/CdtrRefInf/Ref): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-400.00"
+                }
+            ]
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "/",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-400.00"
+                }
+            ]
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": true,
+            "after_accepting_proposal": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                }
+            ],
+            "unallocated": [
+                {
+                    "account_type": "liability_payable",
+                    "balance": "50.50"
+                }
+            ]
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "default",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "/",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-300.00"
+                }
+            ]
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "INV/2026/00002",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "/",
+                    "reference": "INV/2026/00002",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: INV/2026/00002\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nStructured Reference (RmtInf/Strd/CdtrRefInf/Ref): INV/2026/00002\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "/",
+                    "reference": "INV/2026/00002",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: INV/2026/00002\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nStructured Reference (RmtInf/Strd/CdtrRefInf/Ref): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "/",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-400.00"
+                }
+            ]
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": true,
+            "after_accepting_proposal": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                }
+            ],
+            "unallocated": [
+                {
+                    "account_type": "liability_payable",
+                    "balance": "50.50"
+                }
+            ]
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "/",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-300.00"
+                }
+            ]
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "INV/2026/00002",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "/",
+                    "reference": "INV/2026/00002",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: INV/2026/00002\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nStructured Reference (RmtInf/Strd/CdtrRefInf/Ref): INV/2026/00002\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "/",
+                    "reference": "INV/2026/00002",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: INV/2026/00002\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nStructured Reference (RmtInf/Strd/CdtrRefInf/Ref): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": true
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": []
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "/",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-400.00"
+                }
+            ]
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nUnstructured Reference (RmtInf/Ustrd): INV/2026/00002 INV/2026/00003 INV/2026/00004\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": true,
+            "after_accepting_proposal": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                }
+            ],
+            "unallocated": [
+                {
+                    "account_type": "liability_payable",
+                    "balance": "50.50"
+                }
+            ]
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "all_text",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "/",
+                    "reference": "E2E-0001",
+                    "note": "Partner Name (RltdPties/Nm): Synthetic Customer GmbH\nPartner Account Number (RltdPties/Acct): DE89370400440532013000\nTransaction Date (BookgDt): 2026-02-01\nReference: E2E-0001\nCommunication:\nTransaction Type (BkTxCd): PMNT-RCDT-ESCT\nEnd To End Id (Refs/EndToEndId): E2E-0001",
+                    "partner_found": true,
+                    "reconciled": false
+                }
+            ],
+            "source_file_attached": true,
+            "automatic": [],
+            "proposal_offered": false,
+            "after_accepting_proposal": [],
+            "unallocated": [
+                {
+                    "account_type": "asset_current",
+                    "balance": "-300.00"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+# No ports are published and the database lives in memory: nothing persists.
+name: vericorvia-odoo-camt053
+services:
+  db:
+    image: postgres:16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+      POSTGRES_DB: postgres
+    tmpfs: [/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD, pg_isready, -U, odoo]
+      interval: 1s
+      retries: 30
+  odoo:
+    build: .
+    depends_on:
+      db: {condition: service_healthy}

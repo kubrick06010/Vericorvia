@@ -4,6 +4,10 @@ All notable changes to Vericorvia will be recorded here.
 
 ## Unreleased
 
+- Added a reproducible Docker experiment on how Odoo 18 with the OCA modules imports invoice allocations from synthetic camt.053 statements. Structured invoice references and amounts per invoice are lost at import.
+- Repeated the experiment on Tryton 8.2 with the same statements. It also loses structured invoice references and amounts per invoice, which supports H2.
+- Ran the bgERP importer on the same statements and compared six open-source ERPs. bgERP keeps structured invoice numbers; no product checked keeps the amount per invoice.
+- Tested a partial payment in SAP ECC with and without the amount per invoice. With it, the split is exact; without it, SAP refuses to post.
 - Corrected the FIDA status: a provisional agreement and COREPER confirmation had been attributed to FIDA, but the cited Council document records them for the retail investment files. Recorded the Commission's November 2026 intention to withdraw the FIDA proposal.
 - Recorded SCT Rulebook v1.2, effective 2026-09-30, which changes only the address element.
 - Pilot analyser 0.2: analyses only complete cases, separates confirmatory from exploratory cases, and rejects uncontrolled outcomes, missing occurrences and contradictory `preserved` classifications.

@@ -1,0 +1,54 @@
+{
+  "customer": {"name": "Synthetic Customer GmbH", "iban": "DE89370400440532013000"},
+  "company_iban": "ES9121000418450200051332",
+  "invoices": [
+    {"number": "INV/2026/00001", "date": "2026-01-05", "amount": "75.25", "note": "Older open invoice that no payment mentions."},
+    {"number": "INV/2026/00002", "date": "2026-01-10", "amount": "100.00"},
+    {"number": "INV/2026/00003", "date": "2026-01-11", "amount": "250.50"},
+    {"number": "INV/2026/00004", "date": "2026-01-12", "amount": "49.50"}
+  ],
+  "scenarios": [
+    {
+      "id": "single-unstructured",
+      "description": "Control: one payment, one invoice number in free text.",
+      "remittance": "unstructured",
+      "allocations": {"INV/2026/00002": "100.00"}
+    },
+    {
+      "id": "single-creditor-reference",
+      "description": "Control: one payment, one structured creditor reference.",
+      "remittance": "creditor_reference",
+      "allocations": {"INV/2026/00002": "100.00"}
+    },
+    {
+      "id": "aggregate-unstructured",
+      "description": "One payment settles three invoices; numbers in free text.",
+      "remittance": "unstructured",
+      "allocations": {"INV/2026/00002": "100.00", "INV/2026/00003": "250.50", "INV/2026/00004": "49.50"}
+    },
+    {
+      "id": "aggregate-creditor-reference",
+      "description": "One payment settles three invoices; one creditor reference and amount each.",
+      "remittance": "creditor_reference",
+      "allocations": {"INV/2026/00002": "100.00", "INV/2026/00003": "250.50", "INV/2026/00004": "49.50"}
+    },
+    {
+      "id": "aggregate-referred-document",
+      "description": "One payment settles three invoices; one invoice number and amount each.",
+      "remittance": "referred_document",
+      "allocations": {"INV/2026/00002": "100.00", "INV/2026/00003": "250.50", "INV/2026/00004": "49.50"}
+    },
+    {
+      "id": "partial-unstructured",
+      "description": "Second invoice is paid in part; numbers in free text, so the split is not stated.",
+      "remittance": "unstructured",
+      "allocations": {"INV/2026/00002": "100.00", "INV/2026/00003": "150.50", "INV/2026/00004": "49.50"}
+    },
+    {
+      "id": "partial-referred-document",
+      "description": "Second invoice is paid in part; the split is stated per invoice.",
+      "remittance": "referred_document",
+      "allocations": {"INV/2026/00002": "100.00", "INV/2026/00003": "150.50", "INV/2026/00004": "49.50"}
+    }
+  ]
+}

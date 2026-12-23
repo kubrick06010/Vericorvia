@@ -1,0 +1,1500 @@
+{
+    "modules": {
+        "trytond": "8.2.6",
+        "trytond-account-statement": "8.2.1",
+        "trytond-account-statement-sepa": "8.2.0",
+        "trytond-account-statement-rule": "8.2.0"
+    },
+    "observations": [
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-single-unstructured\" you must change lines to have end balance of \u20ac100.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-single-creditor-reference\" you must change lines to have end balance of \u20ac100.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-unstructured\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-creditor-reference\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-referred-document\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-unstructured\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-referred-document\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-single-unstructured\" you must change lines to have end balance of \u20ac100.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-single-creditor-reference\" you must change lines to have end balance of \u20ac100.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-unstructured\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-creditor-reference\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-referred-document\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-unstructured\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "none",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-referred-document\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "250.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-single-creditor-reference\" you must change lines to have end balance of \u20ac100.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-unstructured\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-creditor-reference\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-referred-document\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-unstructured\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-referred-document\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "250.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-single-creditor-reference\" you must change lines to have end balance of \u20ac100.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-unstructured\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-creditor-reference\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-referred-document\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-unstructured\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "whole_text",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-referred-document\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "250.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-single-creditor-reference\" you must change lines to have end balance of \u20ac100.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "400.00"
+                }
+            ],
+            "posted": false,
+            "refused_because": "InvoiceValidationError: Payment lines amount on invoice \"INV/2026/00002\" can not be greater than the invoice amount. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-creditor-reference\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-referred-document\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "300.00"
+                }
+            ],
+            "posted": false,
+            "refused_because": "InvoiceValidationError: Payment lines amount on invoice \"INV/2026/00002\" can not be greater than the invoice amount. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-referred-document\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "250.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-single-creditor-reference\" you must change lines to have end balance of \u20ac100.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "400.00"
+                }
+            ],
+            "posted": false,
+            "refused_because": "InvoiceValidationError: Payment lines amount on invoice \"INV/2026/00002\" can not be greater than the invoice amount. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-creditor-reference\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-aggregate-referred-document\" you must change lines to have end balance of \u20ac400.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "300.00"
+                }
+            ],
+            "posted": false,
+            "refused_because": "InvoiceValidationError: Payment lines amount on invoice \"INV/2026/00002\" can not be greater than the invoice amount. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "first_number",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [],
+            "posted": false,
+            "refused_because": "StatementValidateError: To validate statement \"STMT-partial-referred-document\" you must change lines to have end balance of \u20ac300.00 instead of \u20ac0.00. - ",
+            "open_amounts": null,
+            "states": null
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "250.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "250.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "0.00",
+                "INV/2026/00004": "0.00"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "paid",
+                "INV/2026/00004": "paid"
+            }
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.02",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "0.00",
+                "INV/2026/00004": "0.00"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "paid",
+                "INV/2026/00004": "paid"
+            }
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "0.00",
+                "INV/2026/00004": "0.00"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "paid",
+                "INV/2026/00004": "paid"
+            }
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.02",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "200.00"
+                },
+                {
+                    "invoice": null,
+                    "amount": "0.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "50.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.02",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "200.00"
+                },
+                {
+                    "invoice": null,
+                    "amount": "0.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "50.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "single-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "250.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "single-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "100.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "250.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "aggregate-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "0.00",
+                "INV/2026/00004": "0.00"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "paid",
+                "INV/2026/00004": "paid"
+            }
+        },
+        {
+            "scenario": "aggregate-creditor-reference",
+            "message": "camt.053.001.08",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "0.00",
+                "INV/2026/00004": "0.00"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "paid",
+                "INV/2026/00004": "paid"
+            }
+        },
+        {
+            "scenario": "aggregate-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "400.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "250.50"
+                },
+                {
+                    "invoice": "INV/2026/00004",
+                    "amount": "49.50"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "0.00",
+                "INV/2026/00004": "0.00"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "paid",
+                "INV/2026/00004": "paid"
+            }
+        },
+        {
+            "scenario": "partial-unstructured",
+            "message": "camt.053.001.08",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001\ncamt_remittance_information: INV/2026/00002 INV/2026/00003 INV/2026/00004",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "200.00"
+                },
+                {
+                    "invoice": null,
+                    "amount": "0.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "50.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        },
+        {
+            "scenario": "partial-referred-document",
+            "message": "camt.053.001.08",
+            "rules": "manual",
+            "lines": [
+                {
+                    "amount": "300.00",
+                    "label": "",
+                    "reference": "",
+                    "note": "camt_debtor_iban: DE89370400440532013000\ncamt_debtor_name: Synthetic Customer GmbH\ncamt_end_to_end_identification: E2E-0001",
+                    "partner_found": true
+                }
+            ],
+            "source_file_attached": true,
+            "drafted": [
+                {
+                    "invoice": "INV/2026/00002",
+                    "amount": "100.00"
+                },
+                {
+                    "invoice": "INV/2026/00003",
+                    "amount": "200.00"
+                },
+                {
+                    "invoice": null,
+                    "amount": "0.00"
+                }
+            ],
+            "posted": true,
+            "refused_because": null,
+            "open_amounts": {
+                "INV/2026/00001": "75.25",
+                "INV/2026/00002": "0.00",
+                "INV/2026/00003": "50.50",
+                "INV/2026/00004": "49.50"
+            },
+            "states": {
+                "INV/2026/00001": "posted",
+                "INV/2026/00002": "paid",
+                "INV/2026/00003": "posted",
+                "INV/2026/00004": "posted"
+            }
+        }
+    ]
+}

@@ -51,6 +51,7 @@ Vericorvia would not replace ViDA, EN 16931, Peppol, ISO 20022, eIDAS/EUDI, paym
 - `pilot/` — participant brief, study protocol, privacy/data controls, decision rubric and blank data instruments.
 - `dissemination/` — publication sequence, official routing map and pilot/expert outreach templates.
 - `website/` — source of the public project site.
+- `experiments/` — reproducible tests on real software; [bank statement import in six open-source ERPs](experiments/README.md), three of them run and three read.
 - `scripts/` and `tests/` — validators, pilot analyser, PDF renderers and their regression tests.
 
 ## Evidence policy
