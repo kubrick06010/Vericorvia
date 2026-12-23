@@ -21,7 +21,7 @@ A `camt.053` bank statement can state which invoices a payment settles (`RfrdDoc
 
 ## When the amount is available
 
-[SAP ECC](sap-ecc-payment-advice/README.md) cannot read `camt.053` in the release tested, but it has a payment advice with one line per invoice and amount. With that advice, the partial payment that Odoo and Tryton split wrongly was split exactly. Without it, SAP refused to post.
+[SAP ECC](sap-ecc-payment-advice/README.md) cannot read `camt.053` in the installation tested, but it has a payment advice with one line per invoice and amount. With that advice, the partial payment that Odoo and Tryton split wrongly was split exactly. Without it, SAP refused to post.
 
 ## What it does not show
 
