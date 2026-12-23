@@ -19,9 +19,13 @@ A `camt.053` bank statement can state which invoices a payment settles (`RfrdDoc
 - **Reading the invoice numbers is feasible.** One of six products does it.
 - The message standard already has a place for both, which supports H2, an implementation gap.
 
+## When the amount is available
+
+[SAP ECC](sap-ecc-payment-advice/README.md) cannot read `camt.053` in the release tested, but it has a payment advice with one line per invoice and amount. With that advice, the partial payment that Odoo and Tryton split wrongly was split exactly. Without it, SAP refused to post.
+
 ## What it does not show
 
-- Six products chosen because they are open source and import `camt.053` are not a sample of the market. Commercial ERPs were not checked.
+- Six products chosen because they are open source and import `camt.053` are not a sample of the market. The import of `camt.053` into commercial ERPs was not checked.
 - The statements are synthetic. If banks rarely deliver these fields, there is little reason for an ERP to read them, and the gap would begin earlier in the chain. Evidence from real statements is needed to tell.
 
 ## Code read
